@@ -29,7 +29,40 @@ const NF_ARTICLES = [
     category: 'Events & Travel',
     image: "banner.png",
     excerpt: 'A complete visitor guide to Aero India 2027 in Bengaluru, covering Yelahanka venue travel, BLR airport transfers, chauffeur-driven transport, vehicle options and hotel referral assistance.',
-    content: '<p>The main Aero India 2027 guide connects the event, travel planning and Noir Fleet transportation enquiries.</p>'
+    content: `<p><strong>Aero India 2027</strong>, the 16th edition of India’s flagship aerospace and defence exhibition, is scheduled for <strong>8–12 February 2027</strong> at <strong>Air Force Station Yelahanka, Bengaluru, Karnataka</strong>. For exhibitors, aerospace leaders, defence delegations, media teams and visitors travelling to the event, arranging accommodation and dependable ground transportation early can make the visit significantly easier.</p>
+<p>This guide brings together the essential travel-planning points for Aero India 2027: event dates, venue, airport access, hotel planning, local journeys and chauffeur-driven transport options. Noir Fleet provides pre-arranged ground transportation enquiries for sedans, SUVs, vans and coaches in Bengaluru, subject to confirmation of availability and itinerary.</p>
+<h2>Aero India 2027 dates and venue</h2>
+<p>The official event dates are 8 to 12 February 2027. The venue is Air Force Station Yelahanka in Bengaluru. Aero India is organised by the Department of Defence Production, Ministry of Defence, and brings together aerospace and defence companies, government and military stakeholders, technology specialists, exhibitors and international visitors.</p>
+<p>Visitors should use the official Aero India website for the latest registration, pass, venue-access, security and event-programme information. Entry categories and access conditions can differ between business days, public days and designated experience areas. A transportation provider cannot determine or guarantee event admission.</p>
+<h2>How to reach Air Force Station Yelahanka</h2>
+<h3>From Kempegowda International Airport (BLR)</h3>
+<p>Kempegowda International Airport, Bengaluru (BLR), is the principal airport for most visitors arriving by air. The official Aero India visitor information describes the airport as approximately 35 km from the venue. Actual road distance and journey time depend on the pickup point, route, traffic, security arrangements and event-day restrictions. Allow a practical buffer rather than planning around an optimistic map estimate.</p>
+<p>For an airport-to-venue or airport-to-hotel journey, share your flight number, arrival terminal if known, landing time, passenger count, luggage quantity and final destination in advance. Flight details help the transport team coordinate the pickup, but passengers should still allow time for immigration, baggage collection and airport formalities.</p>
+<h3>By rail or road</h3>
+<p>Visitors arriving by train or from another Indian city should confirm their arrival station, pickup location and onward destination before booking a vehicle. Bengaluru traffic can vary considerably by time of day. For multi-stop schedules, provide the full sequence of addresses and required arrival times so that the itinerary can be assessed realistically.</p>
+<h2>Hotels and accommodation for Aero India 2027</h2>
+<p>Accommodation should be selected with the full visit in mind: venue access, airport arrival, meeting locations, delegation size and the time needed to reach the exhibition. A hotel close to the airport may suit a short overnight stay or an early flight, while a property elsewhere in Bengaluru may be more convenient for meetings or other plans. “Near Aero India” should therefore be assessed against the actual daily itinerary, not just a hotel’s marketing description.</p>
+<p>The official Aero India visitor page publishes accommodation information and selected hotel details. Rates, room inventory, booking conditions and validity dates can change; confirm all terms directly with the hotel or through its authorised booking channel. Noir Fleet can provide <strong>hotel referral assistance</strong> where appropriate. This is a referral facility, not a representation that Noir Fleet owns, operates or directly books hotels, and availability or rates are not guaranteed by Noir Fleet.</p>
+<h2>Ground transportation options during the exhibition</h2>
+<p>A planned transport arrangement can be useful when a visit includes airport transfers, hotel-to-venue journeys, business meetings, hosted guests or group movements. Noir Fleet can receive enquiries for the following vehicle categories in Bengaluru:</p>
+<ul><li><strong>Sedan:</strong> suitable for an individual traveller or a small number of passengers with standard luggage, depending on the vehicle.</li><li><strong>SUV:</strong> useful when passengers need additional cabin or luggage space.</li><li><strong>Van:</strong> an option for small groups travelling together; capacity and luggage allowance depend on the confirmed vehicle.</li><li><strong>Coach:</strong> intended for larger group movements, subject to passenger count, route and availability.</li></ul>
+<p>Vehicle capacity should never be assumed from the category name alone. Confirm the exact passenger count, luggage, accessibility requirements and any equipment being carried before a vehicle is assigned.</p>
+<h2>Planning transport for exhibitors, delegates and business visitors</h2>
+<p>Business visitors often have a tighter schedule than leisure travellers. A day may include an airport arrival, hotel check-in, exhibition access, scheduled meetings and an evening engagement. Share the schedule in one itinerary, including addresses, contact names, preferred pickup times and any fixed arrival deadlines. For several passengers arriving on different flights, separate arrival details help avoid confusion.</p>
+<p>For group transportation, identify a single coordinator and provide a passenger manifest or group count through an appropriate secure channel. Avoid sending passport numbers or other unnecessary sensitive information in an ordinary enquiry.</p>
+<h2>How to request a Noir Fleet transport arrangement</h2>
+<p>To request a quote, email <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with the subject “Aero India 2027 – Bengaluru Transport”. Include travel dates, pickup and drop-off addresses, flight details where relevant, passenger and luggage counts, vehicle category, number of trips and any hourly or multi-day requirements. You can also visit <a href="https://www.noorfleet.com/">Noir Fleet</a> for service information.</p>
+<p>All bookings are subject to route review, vehicle availability, final confirmation and applicable terms. Event access, road closures, security controls and traffic management are determined by the relevant authorities.</p>
+<h2>Aero India 2027 travel checklist</h2>
+<ul><li>Confirm your event registration and the access category that applies to your visit.</li><li>Confirm your hotel independently and check its cancellation and payment terms.</li><li>Book airport and local transportation with sufficient lead time.</li><li>Share accurate flight, pickup, passenger and luggage details.</li><li>Allow extra time for traffic, venue security and event-day restrictions.</li><li>Reconfirm pickup instructions and contact details before each journey.</li></ul>
+<h2>Frequently asked questions</h2>
+<h3>When is Aero India 2027?</h3><p>Aero India 2027 is scheduled for 8–12 February 2027.</p>
+<h3>Where is Aero India 2027 held?</h3><p>The venue is Air Force Station Yelahanka, Bengaluru, Karnataka.</p>
+<h3>Which airport should I use for Aero India?</h3><p>Kempegowda International Airport (BLR) is the principal airport identified in the official visitor information. The official site places it approximately 35 km from the venue.</p>
+<h3>Can Noir Fleet arrange hotels?</h3><p>Noir Fleet can provide hotel referral assistance. It does not represent this as direct hotel ownership or guaranteed hotel booking. Confirm rates and room availability with the hotel or authorised booking channel.</p>
+<h3>What vehicles can I enquire about?</h3><p>Enquiries can be made for sedan, SUV, van and coach transportation, subject to the exact itinerary and availability.</p>
+<h3>Can I book a chauffeur for multiple days?</h3><p>You can enquire about multi-day or scheduled transportation. Share the complete itinerary so the team can review the requirements and confirm what is available.</p>
+<p><em>Event details can change. Check the official <a href="https://aeroindia.gov.in/">Aero India website</a> for current event, registration, access and visitor information.</em></p>`
   },
   {
     slug: 'aero-india-2027-chauffeur-service',
@@ -38,7 +71,35 @@ const NF_ARTICLES = [
     category: 'Chauffeur Services',
     image: "banner.png",
     excerpt: 'Explore chauffeur-driven sedan and SUV options, executive car hire and pre-arranged transportation for Aero India 2027 visitors in Bengaluru.',
-    content: '<p>Chauffeur service and executive car hire for Aero India 2027.</p>'
+    content: `<p>Attending Aero India 2027 in Bengaluru often involves more than a single trip to the exhibition. Executives, exhibitors, international delegates and hosted guests may need airport pickups, hotel transfers, venue journeys and transport between business meetings. A pre-arranged <strong>Aero India 2027 chauffeur service</strong> can help bring those movements into one coordinated itinerary.</p>
+<p>Noir Fleet accepts enquiries for chauffeur-driven ground transportation in Bengaluru across sedan, SUV, van and coach categories. Each request is reviewed against the passenger count, luggage, route, dates and vehicle availability. This page explains what to consider when arranging executive car hire for Aero India; it is not a claim of official event partnership or guaranteed access to the venue.</p>
+<h2>Why plan chauffeur-driven transport in advance?</h2>
+<p>During a major exhibition, several visitors may be moving between the airport, hotels, Air Force Station Yelahanka and meeting locations around Bengaluru. Traffic conditions, event security and access arrangements can affect journey times. Planning the route and pickup instructions in advance gives the transport team the information needed to coordinate the service and helps passengers set realistic schedules.</p>
+<p>For business travellers, the main benefit is itinerary coordination: one request can include arrival details, hotel address, venue movements and meeting stops. If your schedule changes, communicate the update as early as possible so that the revised requirement can be checked.</p>
+<h2>Chauffeur car hire options for Aero India</h2>
+<h3>Sedan with driver</h3>
+<p>A sedan may suit a solo executive, a couple of colleagues or a small passenger group travelling with limited luggage. When enquiring about a sedan for Aero India, specify the number of passengers and bags rather than relying only on the vehicle category.</p>
+<h3>SUV with chauffeur</h3>
+<p>An SUV can be considered when passengers need more cabin room or have additional luggage. It may also be useful for airport transfers or business schedules involving several stops. Confirm the exact model, seating and luggage capacity before final confirmation.</p>
+<h3>Van for small groups</h3>
+<p>A van can simplify transport when a small team is travelling together. Share the passenger count, luggage quantity and any equipment dimensions so the correct configuration can be assessed.</p>
+<h3>Coach for larger delegations</h3>
+<p>For larger groups, a coach enquiry should include the total number of passengers, pickup sequence, venue access requirements and whether the vehicle is needed for a transfer or a scheduled service. Coach availability, capacity and route suitability must be confirmed for the dates requested.</p>
+<h2>Airport pickup and hotel-to-venue movements</h2>
+<p>Kempegowda International Airport (BLR) is the principal airport for Aero India visitors. The official visitor information lists the venue at Air Force Station Yelahanka and places BLR approximately 35 km away. Road journey time is variable and should not be guaranteed in advance. For an airport pickup, provide the airline, flight number, arrival date and time, passenger count, luggage and a reachable contact number.</p>
+<p>For daily venue transfers, provide the hotel or pickup address, requested pickup time, destination gate or approved drop-off point if known, and any fixed meeting time. Follow official event instructions for entry, parking and passenger drop-off; a chauffeur booking does not confer event credentials or vehicle access permissions.</p>
+<h2>Executive car service for meetings and hosted guests</h2>
+<p>Some Aero India itineraries include off-site meetings, dinners or visits elsewhere in Bengaluru. List each stop in the order it is required, with the full address and the expected waiting time. If a meeting may overrun, explain whether the vehicle is needed to remain available or whether a later pickup is acceptable. This helps the team quote the correct service format instead of treating a complex schedule as a simple point-to-point transfer.</p>
+<h2>What to include in your chauffeur service enquiry</h2>
+<ul><li>Dates and approximate service hours for each day.</li><li>Pickup and drop-off addresses, including hotel and venue details.</li><li>Passenger count and luggage quantity.</li><li>Preferred vehicle category: sedan, SUV, van or coach.</li><li>Flight number and arrival time for airport pickups.</li><li>All planned stops, waiting periods and fixed meeting times.</li><li>A coordinator’s name and contact details.</li></ul>
+<h2>Request Aero India 2027 chauffeur transportation</h2>
+<p>Email <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with “Aero India 2027 Chauffeur Service” in the subject line. Include your itinerary and vehicle requirements. Noir Fleet will review the request and respond subject to availability, route feasibility and applicable terms. For wider service information, visit <a href="https://www.noorfleet.com/">Noir Fleet</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can I hire a private car with driver for Aero India 2027?</h3><p>You can send an enquiry for chauffeur-driven sedan or SUV transportation, subject to confirmation for your dates and itinerary.</p>
+<h3>Does Noir Fleet provide VIP or executive transportation?</h3><p>Noir Fleet handles enquiries for premium ground transportation. Share the service expectations and itinerary so the requirement can be reviewed.</p>
+<h3>Can I arrange a car for the full day?</h3><p>Include the requested start and finish times, addresses and expected stops. The team can assess whether the requested schedule can be supported.</p>
+<h3>Can the chauffeur enter the Aero India venue?</h3><p>Venue entry, parking and access are controlled by event and security authorities. A transport reservation does not guarantee vehicle entry. Follow the latest official visitor instructions.</p>
+<h3>Is Noir Fleet an official Aero India transport partner?</h3><p>No official Aero India partnership is being claimed on this page. Transportation is offered as a service enquiry, subject to confirmation.</p>`
   },
   {
     slug: 'aero-india-2027-airport-transfers',
@@ -47,7 +108,34 @@ const NF_ARTICLES = [
     category: 'Airport Transfers',
     image: "banner.png",
     excerpt: 'Plan your Bengaluru airport arrival for Aero India 2027 with guidance on BLR transfers, pickup coordination and chauffeur-driven vehicles.',
-    content: '<p>Airport transfer guidance for Aero India 2027 visitors arriving at Bengaluru airport.</p>'
+    content: `<p>Arriving at Kempegowda International Airport (BLR) for Aero India 2027? Planning the journey from Bengaluru airport to Air Force Station Yelahanka, your hotel or a business meeting starts with accurate flight and destination details. A pre-arranged <strong>Aero India airport transfer</strong> can reduce last-minute coordination and make it easier to manage an event itinerary.</p>
+<p>Aero India 2027 takes place from 8–12 February 2027 at Air Force Station Yelahanka, Bengaluru. The official visitor information describes BLR as approximately 35 km from the venue. This is an approximate reference, not a guaranteed driving distance or travel time; road conditions and event arrangements can change the journey.</p>
+<h2>BLR airport to Aero India 2027 venue</h2>
+<p>When planning a Bangalore airport to Yelahanka transfer, consider the time needed to disembark, clear immigration where applicable, collect baggage and reach the agreed pickup point. Your vehicle journey then depends on traffic, road diversions, security arrangements and the precise drop-off location permitted on the day.</p>
+<p>Do not schedule a meeting immediately after the estimated arrival time. Build a buffer for flight delays and airport formalities, particularly when travelling internationally or with checked luggage. Check official Aero India communications for current venue entry and drop-off instructions.</p>
+<h2>Airport pickup options: sedan, SUV, van and coach</h2>
+<h3>Private airport transfer by sedan</h3>
+<p>A sedan may be appropriate for an individual or small number of passengers travelling with standard luggage. Provide the passenger and bag count before confirming the vehicle.</p>
+<h3>Airport SUV transfer</h3>
+<p>An SUV may be suitable when additional luggage or cabin space is required. The exact seating and luggage allowance depend on the confirmed vehicle, so share your requirements clearly.</p>
+<h3>Van and group airport transfers</h3>
+<p>For colleagues or a delegation arriving together, a van may help keep the group in one vehicle. For larger arrivals, ask about coach transportation. Group transfer planning should account for passenger count, luggage volume, flight arrival patterns and the time required for everyone to assemble.</p>
+<h2>What information is needed for a reliable pickup?</h2>
+<ul><li>Passenger name or group coordinator name.</li><li>Airline and flight number.</li><li>Arrival date and scheduled landing time.</li><li>Passenger count and luggage quantity.</li><li>Destination address and any intermediate stop.</li><li>Reachable mobile or messaging contact.</li><li>Preferred vehicle category.</li></ul>
+<p>For multiple arrivals, send a separate line for each flight and indicate whether passengers should be grouped or transferred individually. Avoid sending unnecessary sensitive identity information in a general transport enquiry.</p>
+<h2>Airport to hotel, hotel to venue and return transfers</h2>
+<p>Some visitors will travel from BLR to a hotel first and then commute to Yelahanka on event days. Others may require a direct airport-to-venue journey or a transfer to a meeting elsewhere in Bengaluru. Share the complete itinerary, not just the first leg, so that the transport requirement can be assessed as a whole.</p>
+<p>For a return airport transfer, provide the departure flight time and terminal details where available. Allow sufficient time for the journey and airport check-in. The appropriate pickup time depends on airline guidance, route conditions and the traveller’s own requirements.</p>
+<h2>Airport taxi or pre-arranged chauffeur transfer?</h2>
+<p>Travellers may compare an on-demand airport taxi with a pre-arranged private car and driver. An on-demand option can suit flexible, simple journeys. A pre-arranged transfer may be useful when the passenger has a fixed meeting, several bags, a group, a specific vehicle requirement or a multi-stop itinerary. Compare the full service details, including pickup instructions, waiting terms, vehicle category and cancellation conditions, before deciding.</p>
+<h2>Request a Bengaluru airport transfer from Noir Fleet</h2>
+<p>Send your details to <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with the subject “Aero India 2027 – BLR Airport Transfer”. Include flight information, destination, passenger and luggage counts, vehicle category and any return journey. All services are subject to availability and written confirmation. Visit <a href="https://www.noorfleet.com/">Noir Fleet</a> for additional information.</p>
+<h2>Frequently asked questions</h2>
+<h3>How far is Aero India from Bengaluru airport?</h3><p>The official Aero India visitor page describes Kempegowda International Airport (BLR) as approximately 35 km from Air Force Station Yelahanka. Actual route distance and journey time vary.</p>
+<h3>Can I book a Bangalore airport taxi to Yelahanka?</h3><p>You can enquire with Noir Fleet about a pre-arranged chauffeur-driven airport transfer. Confirm the vehicle, pickup instructions and price before travel.</p>
+<h3>Can a driver track my flight?</h3><p>Provide your flight number and arrival details in the enquiry so the pickup can be coordinated. Confirm the precise flight-monitoring and waiting arrangements with the reservations team.</p>
+<h3>Can a group book one airport vehicle?</h3><p>Yes, you can enquire about van or coach options. The correct vehicle depends on passenger and luggage volume and must be confirmed.</p>
+<h3>Is airport transfer time guaranteed?</h3><p>No. Traffic, weather, road restrictions, flight changes and security arrangements can affect journey time. Allow a suitable buffer.</p>`
   },
   {
     slug: 'aero-india-2027-hotels-bengaluru',
@@ -56,7 +144,33 @@ const NF_ARTICLES = [
     category: 'Events & Travel',
     image: "banner.png",
     excerpt: 'A practical Bengaluru accommodation guide for Aero India 2027 visitors, with hotel referral assistance clearly distinguished from direct hotel booking.',
-    content: '<p>Hotel and accommodation information for Aero India 2027, including referral assistance.</p>'
+    content: `<p>Finding suitable <strong>hotels for Aero India 2027 in Bengaluru</strong> is an important part of planning a visit to the exhibition. The event is scheduled for 8–12 February 2027 at Air Force Station Yelahanka. Your best accommodation choice depends on more than the distance shown on a map: consider airport access, daily venue travel, business meetings, group size, budget and the time of your appointments.</p>
+<p>This guide explains how to assess Bengaluru accommodation for Aero India visitors and how Noir Fleet’s hotel referral assistance works. <strong>Noir Fleet’s hotel support is referral assistance only</strong>; it should not be interpreted as direct hotel ownership, hotel operation, guaranteed reservations, guaranteed rates or confirmed room inventory.</p>
+<h2>Where should Aero India visitors stay in Bengaluru?</h2>
+<h3>Hotels near Bengaluru airport</h3>
+<p>Airport-area accommodation may suit visitors arriving late, departing early or staying for a short period. It can reduce the distance between the hotel and BLR, but it may not be the most convenient choice for every meeting or daily journey to Yelahanka. Check the full itinerary before choosing.</p>
+<h3>Hotels around North Bengaluru and Yelahanka</h3>
+<p>Accommodation in North Bengaluru may be worth comparing for visitors whose main purpose is attending the exhibition. Confirm the actual address, expected route and access arrangements rather than relying on a broad label such as “near Aero India”. Traffic and event-day restrictions can affect travel even when a hotel appears geographically close.</p>
+<h3>Hotels in other parts of Bengaluru</h3>
+<p>A hotel elsewhere in the city may be more suitable if your programme includes meetings, corporate offices, dining or other commitments away from the venue. Consider the combined travel time across all planned destinations, not only the hotel-to-exhibition leg.</p>
+<h2>How to compare accommodation for Aero India</h2>
+<ul><li><strong>Location:</strong> compare the hotel address against the venue, airport and meeting locations.</li><li><strong>Room availability:</strong> confirm the room type and inventory for the exact dates.</li><li><strong>Total price:</strong> check taxes, breakfast, additional guest charges and other fees.</li><li><strong>Cancellation:</strong> read the cancellation, amendment and no-show policy.</li><li><strong>Check-in:</strong> confirm late-arrival arrangements if your flight lands at night.</li><li><strong>Group needs:</strong> ask about room blocks, billing arrangements and any special requirements directly with the hotel.</li><li><strong>Transport:</strong> assess how you will travel between the hotel, airport and exhibition each day.</li></ul>
+<h2>Official Aero India accommodation information</h2>
+<p>The official Aero India visitor page provides accommodation information and selected hotel listings. The official page has displayed rate-validity information with a date of 15 December 2026; rates and availability should be rechecked because hotel inventory and terms can change. Always confirm the current price, taxes, room availability and booking conditions with the hotel or its authorised booking channel before making payment.</p>
+<p>Use the official event website for the latest published accommodation details: <a href="https://aeroindia.gov.in/visit">Aero India – Plan Your Visit</a>.</p>
+<h2>Noir Fleet hotel referral assistance</h2>
+<p>If you need help identifying accommodation options, you may contact Noir Fleet to enquire about hotel referral assistance. A referral can help direct you towards an accommodation contact or option; it is not a promise that a room is available, that a specific rate will be honoured, or that Noir Fleet will complete the hotel reservation on your behalf. The hotel or its authorised booking channel remains responsible for confirming the reservation, collecting payment and applying its booking terms.</p>
+<h2>Coordinate hotel and airport transportation</h2>
+<p>Once your accommodation is confirmed, plan the ground transportation between BLR, the hotel, Air Force Station Yelahanka and any business meeting locations. Noir Fleet accepts enquiries for sedan, SUV, van and coach transportation, subject to itinerary review and availability. Share the confirmed hotel address, flight information, passenger count, luggage and required journey times.</p>
+<p>For a group, nominate one travel coordinator and send the arrival schedule in a clear format. If passengers arrive on separate flights, list each flight separately. For daily transfers, include the pickup address, destination, preferred time and any additional stop.</p>
+<h2>Request hotel referral or transportation information</h2>
+<p>Email <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with “Aero India 2027 – Hotel / Transport Enquiry”. State clearly whether you need hotel referral assistance, ground transportation or both. For transportation, include the complete itinerary. Hotel referrals and vehicle services are subject to their respective availability and confirmation conditions.</p>
+<h2>Frequently asked questions</h2>
+<h3>Which area is best to stay in for Aero India 2027?</h3><p>It depends on your schedule. Compare airport access, venue journeys and other meeting locations before selecting a hotel.</p>
+<h3>Are there hotels near Air Force Station Yelahanka?</h3><p>There are accommodation options in Bengaluru and North Bengaluru. Check the official Aero India visitor page and confirm each property’s current location, availability and terms.</p>
+<h3>Can Noir Fleet book my hotel?</h3><p>Noir Fleet can provide hotel referral assistance only. Direct hotel booking, room availability and final rates must be confirmed with the hotel or its authorised booking channel.</p>
+<h3>Are published hotel rates guaranteed?</h3><p>No. Rates and room inventory can change. Confirm the current total price, taxes and conditions directly before payment.</p>
+<h3>Can I arrange a car from my hotel to Aero India?</h3><p>You can enquire about sedan, SUV, van or coach transportation. Share your hotel address, passenger count and schedule for review.</p>`
   },
   {
     slug: 'aero-india-2027-corporate-transport',
@@ -65,7 +179,32 @@ const NF_ARTICLES = [
     category: 'Corporate Travel',
     image: "banner.png",
     excerpt: 'Ground transportation planning for Aero India 2027 exhibitors, delegates and business visitors, including airport pickups, meetings and group movements.',
-    content: '<p>Corporate and event transportation planning for Aero India 2027.</p>'
+    content: `<p>Aero India 2027 brings together aerospace and defence companies, government and industry stakeholders, technology specialists, exhibitors, media professionals and international delegations. For organisations attending the event, dependable <strong>corporate transportation in Bengaluru</strong> is part of the wider travel plan: airport arrivals, hotel transfers, venue journeys, client meetings and group movements all need to work around a fixed business schedule.</p>
+<p>The 16th Aero India is scheduled for 8–12 February 2027 at Air Force Station Yelahanka, Bengaluru. Noir Fleet accepts enquiries for pre-arranged ground transportation for exhibitors, delegates, executives and business visitors. This page describes transportation services that can be requested; it does not claim an official Aero India contract, endorsement or venue access privilege.</p>
+<h2>Transportation planning for exhibitors and business visitors</h2>
+<p>Exhibitor teams may need transport for staff arriving on different flights, movement between accommodation and the exhibition, meetings with customers and suppliers, and evening engagements. A complete itinerary makes it easier to identify vehicle requirements and realistic pickup times. Include every stop, rather than sending only a hotel and venue address.</p>
+<p>Delegates and executives may have less flexibility in their schedules. Share fixed meeting times, the expected duration of each stop and a contact person who can communicate changes. Build in time for Bengaluru traffic, event security and any road or drop-off restrictions announced by the authorities.</p>
+<h2>Corporate airport transfers for international delegations</h2>
+<p>Kempegowda International Airport (BLR) is the principal airport for visitors flying to Bengaluru. The official Aero India visitor information lists the airport at approximately 35 km from Air Force Station Yelahanka. Actual journey time will depend on traffic and the specific destination. For international arrivals, allow time for immigration, baggage collection and passengers to assemble before the vehicle departs.</p>
+<p>For a delegation, provide a flight schedule with each passenger group, arrival date, flight number, passenger count and luggage estimate. Where travellers arrive at different times, separate transfers may be more practical than asking one vehicle to wait for every arrival. Confirm waiting arrangements and any applicable charges before the journey.</p>
+<h2>Vehicle options for corporate and event transport</h2>
+<h3>Sedans for executive travel</h3><p>A sedan may suit individual executives or small passenger groups with standard luggage. Confirm the specific vehicle and passenger capacity.</p>
+<h3>SUVs for additional space</h3><p>An SUV may be appropriate for passengers with more luggage or who prefer additional cabin space. Actual capacity varies by vehicle.</p>
+<h3>Vans for teams and small delegations</h3><p>A van can consolidate a small group travelling on a common schedule. Share the passenger count, baggage volume and pickup sequence.</p>
+<h3>Coaches for larger groups</h3><p>Coach transportation can be considered for larger delegations, staff movements or scheduled group transfers. The itinerary must be reviewed for capacity, route suitability, access and availability.</p>
+<h2>Daily disposal, meeting schedules and multi-stop itineraries</h2>
+<p>If your team needs a vehicle available across several meetings, specify the required start and finish times, pickup point, stops and anticipated waiting periods. “Full day” can mean different things to different travellers, so provide actual hours and destinations. If the programme includes several vehicles, identify which passengers are assigned to each one.</p>
+<p>For multiple days, provide a separate schedule for each date. This helps identify changes in passenger numbers, pickup addresses or service hours. Any changes after confirmation should be communicated promptly and remain subject to availability and revised terms.</p>
+<h2>Group coordination and passenger information</h2>
+<p>Choose one corporate travel coordinator to consolidate the itinerary and communicate updates. A simple schedule should show the date, passenger or group, pickup time, pickup address, destination, vehicle category and coordinator contact. Share only the information required to operate the transport; avoid sending unnecessary passport or identity details in a general email.</p>
+<h2>Request corporate transportation for Aero India 2027</h2>
+<p>Contact <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with “Aero India 2027 – Corporate Transportation” in the subject line. Include the event dates you will attend, number of passengers, vehicle categories, flight schedule, hotel or pickup addresses, meeting stops and whether you need transfers or scheduled availability. Noir Fleet will review the request and confirm whether the requested service can be supported.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can Noir Fleet arrange transport for Aero India exhibitors?</h3><p>You can enquire about transportation for exhibitors and their teams, subject to itinerary review and availability.</p>
+<h3>Can you coordinate multiple airport arrivals?</h3><p>Send the flight schedule and passenger groups so the team can assess separate or consolidated transfers.</p>
+<h3>Can I arrange transport for international delegates?</h3><p>Enquiries can be made for airport transfers and local transportation for international visitors. Provide accurate flight and destination details.</p>
+<h3>Are coaches available for corporate groups?</h3><p>Coach enquiries are accepted, subject to capacity, route suitability and availability for the requested dates.</p>
+<h3>Is Noir Fleet an official Aero India transport provider?</h3><p>No official event partnership or endorsement is claimed. Services are offered independently and are subject to confirmation.</p>`
   },
   {
     slug: 'aero-india-2027-vehicle-hire-daily-disposal',
@@ -74,7 +213,35 @@ const NF_ARTICLES = [
     category: 'Vehicle Hire',
     image: "banner.png",
     excerpt: 'Compare sedan, SUV, van and coach transportation options for Aero India 2027, including daily disposal and planned group movements.',
-    content: '<p>Vehicle categories and daily hire planning for Aero India 2027.</p>'
+    content: `<p>Choosing the right vehicle for Aero India 2027 depends on passenger numbers, luggage, journey type and the number of stops in your Bengaluru itinerary. A solo executive travelling between the airport, hotel and Air Force Station Yelahanka has different needs from an exhibitor team or a larger delegation. This guide compares <strong>sedan, SUV, van and coach hire</strong> for the event, including point-to-point transfers and scheduled daily transportation.</p>
+<p>Aero India 2027 takes place from 8–12 February 2027 at Air Force Station Yelahanka, Bengaluru. Noir Fleet accepts enquiries for chauffeur-driven transportation in the vehicle categories listed below. Exact vehicle models, seating, luggage capacity, rates and availability must be confirmed for each booking.</p>
+<h2>Sedan hire with driver</h2>
+<p>A sedan is generally considered for an individual traveller, executive or small passenger group with standard luggage. It can be suitable for airport transfers, hotel-to-venue journeys and individual business meetings. Before requesting a sedan, state the passenger count and number of bags. A category label alone does not establish the exact seating or luggage allowance.</p>
+<h2>SUV hire with chauffeur</h2>
+<p>An SUV may be appropriate when additional passenger or luggage space is needed, or when travellers prefer a larger vehicle. SUV configurations vary, so confirm the specific vehicle, seating capacity and baggage space. For an airport pickup, include the number and size of suitcases, not just the number of passengers.</p>
+<h2>Van hire for small groups</h2>
+<p>A van can help keep colleagues, exhibitors or a small delegation together. It may be useful for airport arrivals, hotel transfers and repeated venue movements. Share the group size, luggage volume, pickup sequence and any equipment being carried. If passengers are arriving on different flights, indicate whether they can wait together or require separate transfers.</p>
+<h2>Coach hire for larger delegations</h2>
+<p>A coach may be considered for larger group transportation, such as scheduled staff movements or delegation transfers. Coach suitability depends on the number of passengers, baggage, route, pickup locations, road conditions and any venue access instructions. Confirm the vehicle size and passenger capacity before finalising the plan.</p>
+<h2>Point-to-point transfers or daily disposal?</h2>
+<h3>Point-to-point car hire</h3>
+<p>A point-to-point transfer is designed around a defined pickup and destination. It can suit an airport-to-hotel journey, hotel-to-exhibition transfer or a single meeting trip. Provide the full addresses and requested pickup time.</p>
+<h3>Hourly or daily vehicle availability</h3>
+<p>If you expect several meetings or changes during the day, you may prefer to enquire about a vehicle remaining available for a specified period. State the requested start and end times, all planned stops, expected waiting and the service dates. Do not assume that a daily service includes unlimited distance, waiting or additional hours; request the applicable inclusions and charges in writing.</p>
+<h3>Multi-day event transportation</h3>
+<p>For a multi-day visit, provide a day-by-day schedule. Passenger numbers, hotel addresses and meeting locations may change from one day to another. A clear schedule helps the reservations team assess the appropriate vehicle category and service arrangement for each date.</p>
+<h2>How to choose the right vehicle</h2>
+<table><thead><tr><th>Vehicle category</th><th>Common use case</th><th>Confirm before booking</th></tr></thead><tbody><tr><td>Sedan</td><td>Individual or small executive transfer</td><td>Passenger and luggage count</td></tr><tr><td>SUV</td><td>Additional cabin or baggage space</td><td>Exact seating and luggage capacity</td></tr><tr><td>Van</td><td>Small group or team movement</td><td>Group size, baggage and configuration</td></tr><tr><td>Coach</td><td>Larger delegation or group movement</td><td>Passenger capacity, route and access</td></tr></tbody></table>
+<h2>Information needed for a vehicle hire quote</h2>
+<ul><li>Travel dates and required service hours.</li><li>Pickup and drop-off addresses for each journey.</li><li>Passenger count and luggage quantity.</li><li>Preferred category: sedan, SUV, van or coach.</li><li>Airport flight details where relevant.</li><li>All stops and any waiting requirements.</li><li>Whether the request is point-to-point, hourly or multi-day.</li></ul>
+<h2>Request Aero India vehicle hire from Noir Fleet</h2>
+<p>Email <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with “Aero India 2027 – Vehicle Hire” in the subject. Attach or paste your itinerary and identify the vehicle category required for each date. The team will review the request and respond subject to availability, route feasibility and applicable terms. More information is available at <a href="https://www.noorfleet.com/">Noir Fleet</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can I hire a sedan for Aero India 2027?</h3><p>You can enquire about sedan transportation for airport, hotel and local journeys, subject to availability.</p>
+<h3>Is SUV hire available with a driver?</h3><p>You can request a chauffeur-driven SUV. Confirm the exact vehicle and passenger/luggage capacity.</p>
+<h3>Can a van be arranged for an exhibitor team?</h3><p>Van enquiries can be made for small groups. Share the group size and luggage requirements.</p>
+<h3>Can I hire a coach for a large group?</h3><p>Coach enquiries are accepted, subject to route, capacity, access and availability.</p>
+<h3>Does daily disposal mean unlimited use?</h3><p>Not necessarily. Ask for the exact service hours, distance or route inclusions, waiting terms and extra-hour or extra-distance charges before confirming.</p>`
   },
   {
     slug: 'aero-india-2027-bengaluru-venue-travel',
@@ -83,7 +250,33 @@ const NF_ARTICLES = [
     category: 'Events & Travel',
     image: "banner.png",
     excerpt: 'Understand travel planning for Air Force Station Yelahanka, Bengaluru airport arrivals and local journeys during Aero India 2027.',
-    content: '<p>Bengaluru venue access and travel planning for Aero India 2027.</p>'
+    content: `<p>Planning how to reach <strong>Air Force Station Yelahanka for Aero India 2027</strong> is an important part of a Bengaluru visit. The exhibition is scheduled for 8–12 February 2027, and visitors may be travelling from Kempegowda International Airport, railway stations, hotels, offices or other parts of the city. This guide explains the key travel considerations and how to plan local transportation around the event.</p>
+<h2>Where is the Aero India 2027 venue?</h2>
+<p>Aero India 2027 is being held at Air Force Station Yelahanka, Bengaluru, Karnataka. The official event website identifies the venue and provides visitor information, registration details and travel guidance. Because the venue is an active Indian Air Force station, entry and movement are subject to official security procedures and event instructions.</p>
+<h2>Travelling from Bengaluru airport to Yelahanka</h2>
+<p>Kempegowda International Airport (BLR) is the principal airport for most visitors arriving by air. The official Aero India visitor page describes the airport as approximately 35 km from the venue. This is an approximate distance; the route and travel time depend on the exact destination, traffic, weather, diversions and event-day arrangements.</p>
+<p>For an airport transfer, plan around the flight arrival time and allow time for baggage collection and airport formalities. If you have a fixed meeting or registration deadline, leave a generous buffer. A driver or transport provider cannot guarantee a specific arrival time in variable traffic.</p>
+<h2>Travelling from Bengaluru railway stations</h2>
+<p>If you arrive by train, confirm the station name and exact exit or pickup point before arranging a car. Bengaluru has more than one major railway arrival point, and using a general description such as “Bangalore station” can cause confusion. Include your train number, arrival time, passenger count and destination address in the transport request.</p>
+<h2>Planning hotel-to-venue journeys</h2>
+<p>Choose accommodation after considering the entire daily schedule. A hotel that is convenient for the airport may not be the closest option for the exhibition, while a property nearer Yelahanka may be less convenient for meetings elsewhere in Bengaluru. Check the actual address and compare the expected journey to each important stop.</p>
+<p>For daily transfers, agree on the pickup point and time in advance. Follow official event directions for permitted drop-off points, parking and pedestrian access. Venue rules can change, and a chauffeur reservation does not guarantee access to restricted areas.</p>
+<h2>Event-day traffic and access planning</h2>
+<p>Large exhibitions can bring heavier traffic around the venue and on major approach roads. Check official updates close to your travel date for security instructions, route advisories, parking information and entry arrangements. Avoid relying on a journey time calculated weeks before the event.</p>
+<p>If your itinerary includes several meetings, list each address in order and identify which appointments have fixed start times. For group travel, nominate a coordinator and ensure passengers know the agreed pickup location. If your plans change, communicate the revised schedule promptly.</p>
+<h2>Choosing transport for your Bengaluru itinerary</h2>
+<p>Noir Fleet accepts enquiries for chauffeur-driven sedans, SUVs, vans and coaches in Bengaluru, subject to availability and itinerary review. A sedan may suit a solo executive; an SUV may provide additional space; a van may suit a small group; and a coach may be considered for larger movements. Confirm the actual seating and luggage capacity for the vehicle offered.</p>
+<p>When comparing private car hire, chauffeur service and taxi options, consider the number of stops, the need for a vehicle to wait, group size, luggage, pickup coordination and the terms of service. The lowest initial price may not include the same waiting time, distance or flexibility as another option. Compare like for like.</p>
+<h2>Useful pre-travel checklist</h2>
+<ul><li>Check event dates, registration and access details on the official Aero India website.</li><li>Save the exact venue and hotel addresses.</li><li>Confirm your airport or railway arrival details.</li><li>Arrange transportation with passenger and luggage counts.</li><li>Allow extra time for traffic and event security.</li><li>Check the latest official directions before travelling to the venue.</li></ul>
+<h2>Arrange local transportation with Noir Fleet</h2>
+<p>For airport transfers, hotel-to-venue journeys, meeting transportation or group movements, email <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with “Aero India 2027 – Bengaluru Travel”. Include dates, addresses, times, passenger count and preferred vehicle category. Requests are subject to availability and written confirmation.</p>
+<h2>Frequently asked questions</h2>
+<h3>Where is Aero India 2027 held in Bengaluru?</h3><p>At Air Force Station Yelahanka, Bengaluru, Karnataka.</p>
+<h3>How far is Yelahanka venue from BLR airport?</h3><p>The official visitor page states approximately 35 km. Actual route distance and travel time can vary.</p>
+<h3>Can I use a taxi to reach Aero India?</h3><p>Visitors can review available taxi, shuttle or pre-arranged private transfer options. Follow the official venue instructions for drop-off and access.</p>
+<h3>Can Noir Fleet arrange a daily car from my hotel?</h3><p>You can enquire about scheduled or hourly transportation. Provide the service hours and complete itinerary for review.</p>
+<h3>Will my chauffeur be allowed inside the venue?</h3><p>Not automatically. Vehicle access, parking and drop-off are controlled by event and security authorities. Follow the latest official instructions.</p>`
   },
   {
     slug: 'aero-india-2027-faq',
@@ -92,7 +285,37 @@ const NF_ARTICLES = [
     category: 'Events & Travel',
     image: "banner.png",
     excerpt: 'Answers to common Aero India 2027 travel questions about chauffeur services, airport transfers, hotel referrals, vehicle categories and group transport.',
-    content: '<p>Frequently asked travel and transportation questions for Aero India 2027.</p>'
+    content: `<p>Preparing for Aero India 2027 in Bengaluru? These frequently asked questions cover the event dates and venue, airport transfers, hotels, chauffeur service, vehicle hire and group transportation. The event is scheduled for <strong>8–12 February 2027</strong> at <strong>Air Force Station Yelahanka, Bengaluru</strong>.</p>
+<h2>Event dates, venue and visitor information</h2>
+<h3>When is Aero India 2027?</h3><p>Aero India 2027 is scheduled for 8–12 February 2027.</p>
+<h3>Where will Aero India 2027 take place?</h3><p>The event venue is Air Force Station Yelahanka in Bengaluru, Karnataka.</p>
+<h3>Where can I find official registration and ticket information?</h3><p>Use the official <a href="https://aeroindia.gov.in/">Aero India website</a> for current registration, pass categories, event access, visitor guidance and announcements. Pass rules and access areas may differ by visitor category and date.</p>
+<h3>Is Aero India 2027 open to the public on all five days?</h3><p>Access arrangements differ across business days, public days and designated experience areas. Check the official visitor page for the current date-wise access rules and eligibility before travelling.</p>
+<h2>Airport transfers and local travel</h2>
+<h3>Which airport is closest to Aero India 2027?</h3><p>Kempegowda International Airport (BLR) is the principal airport listed in the official visitor information.</p>
+<h3>How far is BLR airport from Air Force Station Yelahanka?</h3><p>The official Aero India visitor page describes the airport as approximately 35 km from the venue. Actual driving distance and journey time depend on route and traffic.</p>
+<h3>Can I book an airport transfer from BLR to Aero India?</h3><p>You can enquire with Noir Fleet about a pre-arranged chauffeur-driven transfer. Provide your flight number, arrival time, passenger count, luggage and destination.</p>
+<h3>Should I allow extra time for the airport-to-venue journey?</h3><p>Yes. Allow for baggage collection, airport formalities, traffic, road diversions and event security. Do not rely on a fixed journey-time estimate.</p>
+<h2>Chauffeur service and vehicle hire</h2>
+<h3>Can I hire a chauffeur-driven car for Aero India 2027?</h3><p>You can enquire about chauffeur-driven sedan and SUV transportation in Bengaluru, subject to availability and confirmation.</p>
+<h3>What vehicle categories can I request from Noir Fleet?</h3><p>Enquiries can be made for sedan, SUV, van and coach categories. Exact vehicle, passenger capacity and luggage allowance must be confirmed.</p>
+<h3>Can I hire a private car with driver for the full day?</h3><p>Share the requested start and finish times, pickup address, stops and expected waiting. The team can review the schedule and confirm the service format and applicable terms.</p>
+<h3>Can I arrange transportation for several days?</h3><p>Yes, you can submit a multi-day enquiry. Provide a separate itinerary for each date, including any changes in passenger numbers or destinations.</p>
+<h3>Can I book a van or coach for a group?</h3><p>You can enquire about van or coach transportation. The correct option depends on passenger count, luggage, route and availability.</p>
+<h3>Does a chauffeur booking guarantee access to the Aero India venue?</h3><p>No. Venue entry, parking and drop-off permissions are controlled by the event organisers and security authorities. A transport reservation does not provide event credentials or guarantee vehicle access.</p>
+<h2>Hotels and accommodation</h2>
+<h3>Where should I stay for Aero India 2027?</h3><p>Compare hotels by their actual address, airport access, route to Yelahanka, meeting locations, room availability and cancellation terms. The best location depends on your full schedule.</p>
+<h3>Does Noir Fleet provide hotel booking?</h3><p>Noir Fleet can provide hotel referral assistance only. It does not claim direct hotel ownership or operation, guaranteed hotel reservations, room inventory or rates. Confirm bookings with the hotel or its authorised booking channel.</p>
+<h3>Where can I check official hotel information?</h3><p>Check the accommodation section of the official <a href="https://aeroindia.gov.in/visit">Aero India Plan Your Visit</a> page. Reconfirm rates, taxes, availability and validity dates directly before making payment.</p>
+<h2>Corporate and group transportation</h2>
+<h3>Can exhibitors arrange transport for their teams?</h3><p>Exhibitors can enquire about airport transfers, hotel-to-venue journeys, meeting transportation and group movements. Submit the itinerary and passenger details for review.</p>
+<h3>Can international delegates arrange airport pickups?</h3><p>Yes, enquiries can be made for airport pickups and local transportation. Provide each flight’s details and the group’s destination.</p>
+<h3>What should a corporate transport enquiry include?</h3><p>Include dates, pickup and drop-off addresses, flight details, passenger and luggage counts, vehicle category, stops, required hours and a coordinator contact.</p>
+<h2>Booking and service conditions</h2>
+<h3>How do I request a Noir Fleet quote?</h3><p>Email <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with “Aero India 2027” in the subject and include your itinerary. The team will review the request and respond subject to availability.</p>
+<h3>Are vehicle rates and availability guaranteed by this article?</h3><p>No. This article does not publish a confirmed rate or live inventory. Obtain a written quote and confirmation for your exact dates, itinerary and vehicle requirements.</p>
+<h3>Is Noir Fleet an official Aero India partner?</h3><p>No official Aero India partnership or endorsement is claimed here. Noir Fleet transportation is offered independently and subject to confirmation.</p>
+<p><em>Event schedules, access rules, accommodation details and travel arrangements can change. Always verify event information on the official <a href="https://aeroindia.gov.in/">Aero India website</a> before making plans.</em></p>`
   },
 
      /* GITEX AI ASIA 2027 + INDIA CORPORATE TRANSPORTATION */
