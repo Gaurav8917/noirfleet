@@ -21,6 +21,80 @@
    ════════════════════════════════════════════════════════════════════ */
 
 const NF_ARTICLES = [
+  /* AERO INDIA 2027 — CAMPAIGN ARTICLES */
+  {
+    slug: 'aero-india-2027',
+    title: 'Aero India 2027 Bengaluru: Chauffeur Transport, Airport Transfers & Hotel Guide',
+    date: "December 11, 2026",
+    category: 'Events & Travel',
+    image: "banner.png",
+    excerpt: 'A complete visitor guide to Aero India 2027 in Bengaluru, covering Yelahanka venue travel, BLR airport transfers, chauffeur-driven transport, vehicle options and hotel referral assistance.',
+    content: '<p>The main Aero India 2027 guide connects the event, travel planning and Noir Fleet transportation enquiries.</p>'
+  },
+  {
+    slug: 'aero-india-2027-chauffeur-service',
+    title: 'Aero India 2027 Chauffeur Service & Executive Car Hire in Bengaluru',
+    date: "December 11, 2026",
+    category: 'Chauffeur Services',
+    image: "banner.png",
+    excerpt: 'Explore chauffeur-driven sedan and SUV options, executive car hire and pre-arranged transportation for Aero India 2027 visitors in Bengaluru.',
+    content: '<p>Chauffeur service and executive car hire for Aero India 2027.</p>'
+  },
+  {
+    slug: 'aero-india-2027-airport-transfers',
+    title: 'Aero India 2027 Airport Transfers: BLR to Yelahanka Chauffeur Service',
+    date: "December 11, 2026",
+    category: 'Airport Transfers',
+    image: "banner.png",
+    excerpt: 'Plan your Bengaluru airport arrival for Aero India 2027 with guidance on BLR transfers, pickup coordination and chauffeur-driven vehicles.',
+    content: '<p>Airport transfer guidance for Aero India 2027 visitors arriving at Bengaluru airport.</p>'
+  },
+  {
+    slug: 'aero-india-2027-hotels-bengaluru',
+    title: 'Aero India 2027 Hotels in Bengaluru: Accommodation Guide & Referral Assistance',
+    date: "December 11, 2026",
+    category: 'Events & Travel',
+    image: "banner.png",
+    excerpt: 'A practical Bengaluru accommodation guide for Aero India 2027 visitors, with hotel referral assistance clearly distinguished from direct hotel booking.',
+    content: '<p>Hotel and accommodation information for Aero India 2027, including referral assistance.</p>'
+  },
+  {
+    slug: 'aero-india-2027-corporate-transport',
+    title: 'Aero India 2027 Corporate Transport for Exhibitors, Delegates & Business Visitors',
+    date: "December 11, 2026",
+    category: 'Corporate Travel',
+    image: "banner.png",
+    excerpt: 'Ground transportation planning for Aero India 2027 exhibitors, delegates and business visitors, including airport pickups, meetings and group movements.',
+    content: '<p>Corporate and event transportation planning for Aero India 2027.</p>'
+  },
+  {
+    slug: 'aero-india-2027-vehicle-hire-daily-disposal',
+    title: 'Aero India 2027 Vehicle Hire: Sedan, SUV, Van, Coach & Daily Disposal',
+    date: "December 11, 2026",
+    category: 'Vehicle Hire',
+    image: "banner.png",
+    excerpt: 'Compare sedan, SUV, van and coach transportation options for Aero India 2027, including daily disposal and planned group movements.',
+    content: '<p>Vehicle categories and daily hire planning for Aero India 2027.</p>'
+  },
+  {
+    slug: 'aero-india-2027-bengaluru-venue-travel',
+    title: 'Aero India 2027 Bengaluru Travel Guide: Yelahanka Venue & Airport Planning',
+    date: "December 11, 2026",
+    category: 'Events & Travel',
+    image: "banner.png",
+    excerpt: 'Understand travel planning for Air Force Station Yelahanka, Bengaluru airport arrivals and local journeys during Aero India 2027.',
+    content: '<p>Bengaluru venue access and travel planning for Aero India 2027.</p>'
+  },
+  {
+    slug: 'aero-india-2027-faq',
+    title: 'Aero India 2027 Travel FAQs: Chauffeur Service, Hotels & Airport Transfers',
+    date: "December 11, 2026",
+    category: 'Events & Travel',
+    image: "banner.png",
+    excerpt: 'Answers to common Aero India 2027 travel questions about chauffeur services, airport transfers, hotel referrals, vehicle categories and group transport.',
+    content: '<p>Frequently asked travel and transportation questions for Aero India 2027.</p>'
+  },
+
      /* GITEX AI ASIA 2027 + INDIA CORPORATE TRANSPORTATION */
   {
     slug: "india-chauffeur-transportation-gitex-ai-asia-2027",
