@@ -21,6 +21,150 @@
    ════════════════════════════════════════════════════════════════════ */
 
 const NF_ARTICLES = [
+
+  /* SINGAPORE — CORPORATE TRANSPORTATION & EVENTS */
+  {
+    slug: "singapore-corporate-transportation-events",
+    title: "Corporate Transportation Singapore | Executive Chauffeur & Event Transfers",
+    date: "December 12, 2026",
+    category: "Corporate Travel",
+    image: "banner.png",
+    excerpt: "Plan corporate transportation in Singapore with Noir Fleet. Explore executive chauffeur services, Changi Airport transfers, business meeting travel and transportation for conferences, exhibitions and VIP guests.",
+    content: `
+      <p>Singapore is a leading destination for international business, conferences, exhibitions and corporate meetings. Executives, speakers, exhibitors and visiting delegations often need to move between Changi Airport, hotels, offices, convention venues and private meeting locations on a carefully planned schedule. Reliable <strong>corporate transportation in Singapore</strong> helps make those movements easier to coordinate.</p>
+
+      <p><strong>Noir Fleet</strong> supports premium chauffeur-driven ground transportation requirements in Singapore, including executive journeys, airport transfers, business meetings and event-related movements. Whether you are arranging an executive sedan for a visiting director or an SUV for colleagues travelling together, share your itinerary with our team so the appropriate arrangement can be reviewed. All services are subject to vehicle availability, route feasibility and booking confirmation.</p>
+
+      <h2>Corporate Transportation in Singapore for Business Travellers</h2>
+      <p>A business visit can involve several journeys in one day: an airport pickup, hotel check-in, meetings across the city, a conference or exhibition visit and an evening engagement. Coordinating each journey separately can create avoidable communication and timing challenges. A pre-arranged corporate car service gives the travel coordinator one itinerary to work from and helps keep the day's movements organised.</p>
+      <p>Noir Fleet can assist with enquiries for:</p>
+      <ul>
+        <li>Executive airport pickups and drop-offs.</li>
+        <li>Hotel-to-office and office-to-hotel transfers.</li>
+        <li>Transportation between corporate meetings.</li>
+        <li>Business dinners and hosted guest movements.</li>
+        <li>Conference, convention and exhibition transfers.</li>
+        <li>VIP and senior-management transportation.</li>
+        <li>Hourly or multi-stop chauffeur requirements, subject to confirmation.</li>
+      </ul>
+
+      <h2>Executive Chauffeur Service in Singapore</h2>
+      <p>An executive chauffeur service is useful when punctuality, clear communication and a professionally coordinated journey matter. It can be arranged for visiting leadership teams, business travellers, speakers, clients and invited guests. When making an enquiry, provide the passenger count, luggage requirements, pickup address, destination and any fixed arrival time.</p>
+
+      <h3>Executive sedan with driver</h3>
+      <p>A chauffeur-driven sedan is a practical option for an individual executive or a small number of passengers travelling with standard luggage. It can be suitable for airport transfers, hotel pickups and journeys between business appointments.</p>
+
+      <h3>Premium SUV with chauffeur</h3>
+      <p>A premium SUV may be preferable when passengers need additional cabin or luggage space. It can suit small executive groups, airport journeys and itineraries with several stops. The exact vehicle, seating and luggage capacity should be confirmed before the booking is finalised.</p>
+
+      <p>For larger delegations or multi-vehicle programmes, share the passenger numbers and movement schedule. The team can review the requirement and advise what can be arranged. Do not assume a vehicle category or capacity until it has been confirmed in writing.</p>
+
+      <h2>Singapore Changi Airport Transfers for Executives</h2>
+      <p>For many international visitors, <strong>Singapore Changi Airport (SIN)</strong> is the first point of arrival. A pre-arranged private airport transfer can connect the airport with a hotel, office, convention venue or meeting location. It is especially helpful when an executive has a fixed appointment or when several visitors are arriving on different flights.</p>
+      <p>To coordinate an airport pickup, provide the airline and flight number, arrival date and scheduled time, passenger count, luggage quantity, destination and a reachable contact number. Flight information can help with arrival coordination, but passengers should still allow time for immigration, baggage collection and airport formalities. Actual journey times depend on traffic and the precise pickup and drop-off points.</p>
+      <p>For departures, allow an appropriate buffer for check-in, security and airport procedures. If the traveller has a meeting before the flight, include the meeting address and expected finish time so the transfer can be assessed realistically.</p>
+
+      <h2>Transportation for Conferences, Exhibitions and Corporate Events</h2>
+      <p>Singapore hosts international meetings, incentives, conventions and exhibitions across technology, healthcare, finance, aviation, manufacturing, education and many other industries. Event transportation may involve airport arrivals, hotel-to-venue transfers, speaker movements, exhibitor schedules, VIP guests and business meetings outside the main venue.</p>
+      <p>Noir Fleet can review transportation enquiries for:</p>
+      <ul>
+        <li>International conferences and business summits.</li>
+        <li>Technology, artificial intelligence and cybersecurity events.</li>
+        <li>Medical, pharmaceutical and healthcare congresses.</li>
+        <li>Trade exhibitions and industry expos.</li>
+        <li>Corporate leadership and investor meetings.</li>
+        <li>Speaker, keynote guest and VIP programmes.</li>
+        <li>Product launches, corporate hospitality and private functions.</li>
+      </ul>
+      <p>Each event has its own schedule and access arrangements. Share the event name, official venue, travel dates, passenger numbers and required journeys. Venue access, parking permissions and event credentials are controlled by the organiser and relevant authorities; a transportation booking does not guarantee access to restricted areas.</p>
+
+      <h2>Key Business and Exhibition Venues in Singapore</h2>
+      <h3>Marina Bay Sands Expo and Convention Centre</h3>
+      <p>Located in the Marina Bay district, Marina Bay Sands Expo and Convention Centre is a major venue for conventions, exhibitions and corporate events. Visitors may need transfers between Changi Airport, nearby hotels, offices and the convention centre. Confirm the event's designated entrance and pickup instructions before travel.</p>
+
+      <h3>Suntec Singapore Convention and Exhibition Centre</h3>
+      <p>Suntec Singapore is a central venue for conferences, exhibitions and business events. Its location within the city makes it relevant for itineraries that combine event attendance with hotel stays, corporate meetings and business dining. Allow for local traffic and confirm the correct drop-off point for the event.</p>
+
+      <h3>Singapore EXPO</h3>
+      <p>Singapore EXPO is a major meetings, incentives, conventions and exhibitions venue in the Changi area. It is a frequent destination for trade shows and industry exhibitions. When arranging transportation, share the specific hall or event entrance where available, as the venue hosts multiple events and activities.</p>
+
+      <h3>Changi Exhibition Centre</h3>
+      <p>For events held at Changi Exhibition Centre, check the organiser's latest visitor information and transport instructions before confirming the itinerary. Its location in the eastern part of Singapore means the pickup schedule should be planned around the actual event timings and road conditions.</p>
+
+      <h2>Speaker, VIP and International Delegate Transportation</h2>
+      <p>Speaker and VIP programmes often involve more than a direct hotel-to-venue journey. A guest may require an airport pickup, hotel transfer, sound-check or briefing visit, event arrival, private meeting and evening engagement. A clear itinerary helps the transport coordinator understand the sequence and timing of each movement.</p>
+      <p>For international delegations, it is useful to appoint one travel coordinator and provide a consolidated schedule. If passengers arrive on different flights, list each arrival separately. For group movements, confirm passenger and luggage counts, accessibility needs and whether vehicles are required to wait between appointments.</p>
+      <p>Where privacy or discretion is important, communicate the service expectations and contact arrangements in advance. Share only the personal information necessary to coordinate the booking, using an appropriate secure channel for sensitive details.</p>
+
+      <h2>Private Car with Driver for Business Meetings</h2>
+      <p>A private car with driver can be convenient for executives attending several appointments around Singapore. Instead of arranging a separate ride for each stop, you can enquire about an hourly or dedicated chauffeur arrangement, subject to the agreed booking terms and availability.</p>
+      <p>When requesting this service, provide the planned start and finish times, all known stops, expected waiting periods and any appointment that requires a fixed arrival time. If the itinerary may change during the day, explain this when enquiring so the team can clarify how changes and additional time are handled.</p>
+
+      <h2>How to Plan Corporate Transportation in Singapore</h2>
+      <ol>
+        <li><strong>Confirm the schedule:</strong> List travel dates, pickup times, destinations and fixed appointment times.</li>
+        <li><strong>Share passenger and luggage details:</strong> These determine which vehicle category may be suitable.</li>
+        <li><strong>Provide flight information:</strong> Include flight numbers and arrival details for airport transfers.</li>
+        <li><strong>Identify the exact venue:</strong> Include the event name, building, hall or approved pickup point.</li>
+        <li><strong>Plan group movements:</strong> Consolidate the passenger list and identify one main coordinator.</li>
+        <li><strong>Allow realistic travel time:</strong> Traffic, event schedules and access arrangements can affect journeys.</li>
+        <li><strong>Confirm the booking:</strong> Obtain written confirmation of the vehicle, service, timings and applicable terms.</li>
+      </ol>
+
+      <h2>Why Arrange Corporate Chauffeur Transportation with Noir Fleet?</h2>
+      <p>Noir Fleet focuses on premium chauffeur-driven ground transportation for corporate travellers, executives, VIPs and event-related movements. Our approach centres on professional coordination, clear communication and planning journeys around the passenger's itinerary.</p>
+      <p>For Singapore enquiries, our team can review executive sedan and SUV requirements, airport transfers, business meeting schedules and event transportation. For larger or more complex programmes, provide the full movement plan so the requirements can be assessed before any service is confirmed.</p>
+      <p>Companies coordinating travel in more than one destination can also contact Noir Fleet about international ground transportation requirements. Service availability, vehicle categories and operating arrangements are confirmed destination by destination.</p>
+
+      <h2>Request Corporate Transportation in Singapore</h2>
+      <p>Planning an executive visit, business meeting, conference or exhibition in Singapore? Contact Noir Fleet with your itinerary so our team can review the transportation requirement.</p>
+      <p>For a useful quotation request, include:</p>
+      <ul>
+        <li>Travel date and requested pickup time.</li>
+        <li>Pickup and drop-off addresses.</li>
+        <li>Passenger count and luggage quantity.</li>
+        <li>Preferred vehicle category.</li>
+        <li>Flight details for airport transfers.</li>
+        <li>All planned stops and expected service duration.</li>
+        <li>Any special coordination or accessibility requirements.</li>
+      </ul>
+      <p><strong>Email:</strong> <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a><br>
+      <strong>Website:</strong> <a href="https://www.noorfleet.com/">www.noorfleet.com</a><br>
+      <strong>WhatsApp:</strong> +91 7203070345</p>
+      <p><strong>Noir Fleet — Presence begins before arrival.</strong></p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Does Noir Fleet provide corporate transportation in Singapore?</h3>
+      <p>Noir Fleet accepts enquiries for corporate ground transportation in Singapore, including executive journeys, airport transfers, business meetings and event-related movements. Each request is subject to confirmation.</p>
+
+      <h3>Can I book an executive chauffeur service in Singapore?</h3>
+      <p>You can enquire about chauffeur-driven sedan and SUV transportation. Share your date, itinerary, passenger count and luggage requirements so the appropriate arrangement can be reviewed.</p>
+
+      <h3>Can Noir Fleet arrange transfers from Singapore Changi Airport?</h3>
+      <p>Yes, you can enquire about private airport transfers between Changi Airport, hotels, offices and event venues in Singapore. Provide your flight details and destination when requesting a quotation.</p>
+
+      <h3>Can companies arrange transportation for conferences and exhibitions?</h3>
+      <p>Companies and event organisers can enquire about transportation for delegates, speakers, exhibitors, executives and VIP guests. Provide the official venue, event dates and movement schedule.</p>
+
+      <h3>Can I arrange a private car with driver for a full business day?</h3>
+      <p>You can enquire about hourly or dedicated chauffeur arrangements for multi-stop business itineraries. The requested hours, stops, waiting time and booking terms must be confirmed.</p>
+
+      <h3>Which vehicle categories can I request in Singapore?</h3>
+      <p>Enquiries can be made for executive sedan and SUV categories. The exact vehicle and passenger and luggage capacity are confirmed according to availability and the itinerary.</p>
+
+      <h3>Can Noir Fleet coordinate transportation for multiple executives?</h3>
+      <p>Yes. Share the passenger numbers, arrival details, destinations and schedule. The team can review the requirement and confirm what arrangements are possible.</p>
+
+      <h3>How early should I book corporate transportation in Singapore?</h3>
+      <p>Advance enquiry is recommended, particularly during major conferences, exhibitions and busy travel periods. Early planning gives more time to review vehicle availability and coordinate the itinerary.</p>
+
+      <h3>Does a chauffeur booking guarantee access to an event venue?</h3>
+      <p>No. Venue entry, parking, security checks and restricted-area access are controlled by event organisers and relevant authorities. Passengers should follow the latest official event instructions.</p>
+
+      <h3>How can I request a corporate transportation quotation?</h3>
+      <p>Email <a href="mailto:reservations@noorfleet.com">reservations@noorfleet.com</a> with your travel dates, pickup and drop-off locations, passenger count, vehicle preference and itinerary. You can also visit <a href="https://www.noorfleet.com/">Noir Fleet's website</a>.</p>
+    `
+  },
   /* AERO INDIA 2027 — CAMPAIGN ARTICLES */
   {
     slug: 'aero-india-2027',
