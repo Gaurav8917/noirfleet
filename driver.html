@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>NoirFleet Chauffeur Duty</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0e0e10;color:#f6f3ec;font:16px/1.45 system-ui,-apple-system,Roboto,sans-serif}
+  main{max-width:520px;margin:0 auto;padding:16px 16px 60px}
+  h1{font-size:15px;letter-spacing:.3em;color:#c6a15b;margin:4px 0 14px;font-weight:700}
+  .card{background:#1a1918;border:1px solid rgba(198,161,91,.25);border-radius:14px;padding:14px;margin-bottom:12px}
+  .label{font-size:11px;letter-spacing:.14em;color:#8a8880;text-transform:uppercase;margin-bottom:4px}
+  .big{font-size:20px;font-weight:700}
+  .muted{color:#8a8880;font-size:13px}
+  .row{display:flex;gap:8px;margin-top:10px}
+  button,a.btn{font:inherit;font-weight:700;border-radius:12px;border:1px solid #c6a15b;background:transparent;color:#c6a15b;padding:12px;width:100%;text-align:center;text-decoration:none;display:block;cursor:pointer}
+  button.primary{background:#c6a15b;color:#0e0e10;font-size:19px;padding:18px}
+  button:disabled{opacity:.4;cursor:default}
+  input,select{font:inherit;width:100%;padding:12px;border-radius:10px;border:1px solid rgba(198,161,91,.35);background:#0e0e10;color:#f6f3ec}
+  .ok{color:#6e9c7c}.bad{color:#c86b5e}
+  ol{margin:6px 0;padding-left:20px}
+  .steps div{padding:3px 0;color:#8a8880}.steps div.done{color:#f6f3ec}
+  #ask{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;padding:20px}
+  #ask .card{width:100%;max-width:420px}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <h1>NOIRFLEET · CHAUFFEUR</h1>
+  <div class="card" id="notice">Opening your duty…</div>
+
+  <div id="duty" hidden>
+    <div class="card">
+      <div class="label" id="service"></div>
+      <div class="big" id="pickupTime"></div>
+      <div style="margin-top:8px"><span class="muted">Passenger</span> <b id="pax"></b></div>
+      <div class="muted" id="flight"></div>
+      <div class="row"><a class="btn" id="callPax">Call passenger</a><a class="btn" href="tel:+917203070345">Call NoirFleet</a></div>
+    </div>
+
+    <div class="card">
+      <div class="label">Pickup</div>
+      <div id="from"></div>
+      <div class="row"><a class="btn" id="navFrom" target="_blank" rel="noopener">Navigate to pickup</a></div>
+      <div id="dropBox">
+        <div class="label" style="margin-top:14px">Drop</div>
+        <div id="to"></div>
+        <div class="row"><a class="btn" id="navTo" target="_blank" rel="noopener">Navigate to drop</a></div>
+      </div>
+      <div class="muted" id="notes" style="margin-top:10px"></div>
+    </div>
+
+    <div class="card">
+      <div class="label">Location</div>
+      <div id="gps" class="bad">Not shared. Buttons stay locked until you share it.</div>
+      <div class="row"><button id="start">Share location &amp; start</button></div>
+    </div>
+
+    <div class="card">
+      <div class="label">Trip status</div>
+      <div class="steps" id="steps"></div>
+      <div class="muted" id="hint" style="margin:8px 0"></div>
+      <button class="primary" id="next" disabled></button>
+      <div class="row"><button id="undo" hidden></button></div>
+      <div class="muted" id="sending" role="status" style="margin-top:8px"></div>
+    </div>
+
+    <div class="card">
+      <div class="label">Parking / toll paid by you</div>
+      <div class="row">
+        <select id="kind"><option>Parking</option><option>Toll</option><option>Other</option></select>
+        <input id="amount" type="number" inputmode="decimal" min="1" max="100000" placeholder="₹ amount">
+      </div>
+      <div class="row"><button id="addExpense" disabled>Add expense</button></div>
+      <div class="muted" id="expenses"></div>
+    </div>
+
+    <div class="card muted">
+      <b style="color:#f6f3ec">Keep this page on screen.</b> Do not lock the phone.
+      <ol>
+        <li>Tap Navigate and start navigation in Google Maps.</li>
+        <li>Press the Home button, so Maps becomes a small window.</li>
+        <li>Open this page again. Keep it behind the map window.</li>
+      </ol>
+    </div>
+  </div>
+</main>
+
+<div id="ask"><div class="card">
+  <div class="big" id="askTitle"></div>
+  <p id="askText"></p>
+  <div class="row"><button id="askNo">No</button><button class="primary" id="askYes">Yes</button></div>
+</div></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-app.js";
+import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-auth.js";
+import { getFirestore, doc, collection, onSnapshot, setDoc, updateDoc, writeBatch, serverTimestamp, deleteField, Timestamp }
+  from "https://www.gstatic.com/firebasejs/12.16.0/firebase-firestore.js";
+
+const app = initializeApp({
+  apiKey: "AIzaSyDjKwF-x3F2ZtOH8Mvb8lUj3Chotfh4Z2g",
+  authDomain: "noirfleet-139a7.firebaseapp.com",
+  projectId: "noirfleet-139a7",
+  storageBucket: "noirfleet-139a7.firebasestorage.app",
+  messagingSenderId: "767697027231",
+  appId: "1:767697027231:web:1485fd8c6f6fba3c8422aa",
+});
+const auth = getAuth(app);
+const db = getFirestore(app);
+const $ = (id) => document.getElementById(id);
+
+const ORDER = ["driver_assigned", "ontheway", "arrived", "enroute", "completed"];
+const STAMP = { ontheway: "onthewayAt", arrived: "arrivedAt", enroute: "enrouteAt", completed: "completedAt" };
+const NAME = { ontheway: "On the way to pickup", arrived: "Arrived at pickup", enroute: "Passenger on board", completed: "Trip completed" };
+const ASK = {
+  ontheway: "Are you leaving for the pickup point now?",
+  arrived: "Have you reached the pickup point?",
+  enroute: "Is the passenger seated in the car?",
+  completed: "Have you dropped the passenger at the final point?",
+};
+const HINT = {
+  driver_assigned: "Tap when you start for the pickup.",
+  ontheway: "Tap when you reach the pickup point.",
+  arrived: "Have the name board ready. Tap once the passenger is seated.",
+  enroute: "Tap after the final drop.",
+  completed: "Thank you. Trip recorded.",
+};
+const UNDO_MINUTES = 10;
+
+const token = new URLSearchParams(location.hash.slice(1)).get("t") || "";
+let link = null, position = null, watching = false, busy = false, lastSent = 0, wake = null, completedSeen = 0;
+const added = [];
+
+const notice = (text) => { $("notice").textContent = text; $("notice").hidden = !text; };
+const closed = () => { $("duty").hidden = true; notice("This duty link is closed, or it is already in use on another phone. Please contact NoirFleet for a new link."); stopWatch(); };
+
+function ask(title, text) {
+  return new Promise((resolve) => {
+    $("askTitle").textContent = title;
+    $("askText").textContent = text;
+    $("ask").style.display = "flex";
+    const done = (answer) => { $("ask").style.display = "none"; resolve(answer); };
+    $("askYes").onclick = () => done(true);
+    $("askNo").onclick = () => done(false);
+  });
+}
+
+/* ---------- location ---------- */
+const fix = (p) => ({ lat: p.coords.latitude, lon: p.coords.longitude, accuracy: p.coords.accuracy ?? null, heading: p.coords.heading ?? null, speed: p.coords.speed ?? null, time: p.timestamp || Date.now() });
+const getPosition = () => new Promise((resolve, reject) =>
+  navigator.geolocation.getCurrentPosition((p) => resolve(fix(p)), reject, { enableHighAccuracy: true, timeout: 20000, maximumAge: 5000 }));
+
+const live = () => link && ORDER.indexOf(link.status) >= 0 && link.status !== "completed";
+
+async function sendLocation(force) {
+  if (!position || !live() || link.claimedBy !== auth.currentUser.uid) return;
+  if (!force && Date.now() - lastSent < 10000) return;
+  lastSent = Date.now();
+  const { time, ...point } = position;
+  try {
+    await setDoc(doc(db, "tripLocations", link.tripId), { driverId: auth.currentUser.uid, ...point, updatedAt: serverTimestamp() });
+    showGps(true, "Shared · " + new Date().toLocaleTimeString("en-IN"));
+  } catch (e) {
+    showGps(false, "Location could not be sent. Check internet.");
+  }
+}
+
+function showGps(ok, text) {
+  $("gps").className = ok ? "ok" : "bad";
+  $("gps").textContent = text;
+  render();
+}
+
+let watchId = null, beat = null;
+function stopWatch() {
+  if (watchId !== null) navigator.geolocation.clearWatch(watchId);
+  clearInterval(beat);
+  watchId = null; watching = false;
+  if (wake) wake.release().catch(() => {});
+}
+
+function gpsError(e) {
+  if (e && e.code === 1) { position = null; showGps(false, "Location is blocked. Allow it for this site in your browser settings, then tap Share again."); }
+  else showGps(false, "No GPS signal. Turn on location and try again.");
+}
+
+async function keepAwake() {
+  try {
+    if ("wakeLock" in navigator && document.visibilityState === "visible" && watching) wake = await navigator.wakeLock.request("screen");
+  } catch (e) {}
+}
+
+$("start").onclick = async () => {
+  if (!navigator.geolocation) return showGps(false, "This browser cannot share location. Open the link in Chrome.");
+  $("start").disabled = true;
+  showGps(false, "Getting your location…");
+  try {
+    position = await getPosition();
+    if (!link.claimedBy) await updateDoc(doc(db, "driverLinks", token), { claimedBy: auth.currentUser.uid, claimedAt: serverTimestamp() });
+    link.claimedBy = auth.currentUser.uid;
+    stopWatch();
+    watching = true;
+    watchId = navigator.geolocation.watchPosition((p) => { position = fix(p); sendLocation(false); }, gpsError, { enableHighAccuracy: true, maximumAge: 5000 });
+    // A parked car produces no movement events, so also send on a timer.
+    beat = setInterval(async () => { try { position = await getPosition(); sendLocation(false); } catch (e) { gpsError(e); } }, 30000);
+    keepAwake();
+    await sendLocation(true);
+    showGps(true, "Shared · " + new Date().toLocaleTimeString("en-IN"));
+  } catch (e) {
+    if (e && e.code === "permission-denied") closed(); else gpsError(e);
+  }
+  $("start").disabled = false;
+};
+
+document.addEventListener("visibilitychange", async () => {
+  if (document.visibilityState !== "visible" || !watching) return;
+  keepAwake();
+  try { position = await getPosition(); sendLocation(true); } catch (e) { gpsError(e); }
+});
+
+/* ---------- status buttons ---------- */
+async function freshPosition() {
+  try { position = await getPosition(); } catch (e) {
+    if (!position || Date.now() - position.time > 120000) throw e;
+  }
+  return position;
+}
+
+async function move(to, undo) {
+  if (busy) return;
+  const from = link.status;
+  busy = true; render();
+  $("sending").textContent = "Saving…";
+  try {
+    const at = await freshPosition();
+    const event = doc(collection(db, "tripRequests", link.tripId, "events"));
+    const trip = { status: to, lastEventId: event.id };
+    if (undo) {
+      trip[STAMP[from]] = deleteField();
+      if (from === "completed") trip.completedBy = deleteField();
+    } else {
+      trip[STAMP[to]] = serverTimestamp();
+      if (to === "completed") trip.completedBy = "driver";
+    }
+    const batch = writeBatch(db);
+    batch.update(doc(db, "tripRequests", link.tripId), trip);
+    batch.update(doc(db, "driverLinks", token), { status: to, updatedAt: serverTimestamp() });
+    batch.set(event, {
+      type: undo ? "undo" : "status", status: to, from, by: "driver",
+      at: serverTimestamp(), deviceAt: Timestamp.now(),
+      lat: at.lat, lon: at.lon, accuracy: at.accuracy,
+    });
+    const slow = setTimeout(() => { $("sending").textContent = "Waiting for internet. Keep this page open."; }, 8000);
+    try { await batch.commit(); } finally { clearTimeout(slow); }
+    $("sending").textContent = "Saved at " + new Date().toLocaleTimeString("en-IN");
+    link.status = to;
+    if (to === "completed") completedSeen = Date.now();
+    sendLocation(true);
+  } catch (e) {
+    $("sending").textContent = e && e.code === "permission-denied"
+      ? "Not accepted. The trip may have changed. Call NoirFleet."
+      : "Not saved. Check GPS and internet, then try again.";
+  }
+  busy = false; render();
+}
+
+$("next").onclick = async () => {
+  const to = ORDER[ORDER.indexOf(link.status) + 1];
+  if (to && (await ask(NAME[to] + "?", ASK[to]))) move(to, false);
+};
+$("undo").onclick = async () => {
+  const current = link.status;
+  if (await ask("Undo “" + NAME[current] + "”?", "Use this only if you tapped it by mistake.")) move(ORDER[ORDER.indexOf(current) - 1], true);
+};
+
+/* ---------- expenses ---------- */
+$("addExpense").onclick = async () => {
+  const amount = Math.round(Number($("amount").value) * 100) / 100;
+  const kind = $("kind").value;
+  if (!(amount > 0 && amount <= 100000)) { $("expenses").textContent = "Enter the amount."; return; }
+  if (!(await ask("Add " + kind.toLowerCase() + " ₹" + amount + "?", "Keep the receipt."))) return;
+  $("addExpense").disabled = true;
+  try {
+    const at = await freshPosition();
+    await setDoc(doc(collection(db, "tripRequests", link.tripId, "events")), {
+      type: "expense", kind, amount, by: "driver", at: serverTimestamp(), deviceAt: Timestamp.now(),
+      lat: at.lat, lon: at.lon, accuracy: at.accuracy,
+    });
+    added.push(kind + " ₹" + amount);
+    $("amount").value = "";
+    $("expenses").textContent = "Added: " + added.join(", ");
+  } catch (e) {
+    $("expenses").textContent = "Not saved. Try again.";
+  }
+  render();
+};
+
+/* ---------- screen ---------- */
+const maps = (lat, lon, address) => "https://www.google.com/maps/dir/?api=1&destination=" +
+  encodeURIComponent(lat != null && lon != null ? lat + "," + lon : address);
+
+function render() {
+  if (!link) return;
+  const shared = watching && !!position;
+  const index = ORDER.indexOf(link.status);
+  const to = ORDER[index + 1];
+  $("start").hidden = shared || link.status === "completed";
+  $("next").hidden = !to;
+  $("next").textContent = to ? NAME[to] : "";
+  $("next").disabled = !shared || busy;
+  $("hint").textContent = HINT[link.status] || "";
+  const canUndo = index > 0 && (link.status !== "completed" || (completedSeen && Date.now() - completedSeen < UNDO_MINUTES * 60000));
+  $("undo").hidden = !canUndo;
+  $("undo").textContent = canUndo ? "Undo: " + NAME[link.status] : "";
+  $("undo").disabled = busy || (!shared && link.status !== "completed");
+  $("addExpense").disabled = !(shared || link.status === "completed") || busy;
+  $("steps").innerHTML = "";
+  ORDER.slice(1).forEach((key, i) => {
+    const line = document.createElement("div");
+    const done = index >= i + 1;
+    line.className = done ? "done" : "";
+    line.textContent = (done ? "✓ " : "○ ") + NAME[key];
+    $("steps").appendChild(line);
+  });
+}
+
+function show(data) {
+  if (!data.active || ORDER.indexOf(data.status) < 0) return closed();
+  link = data;
+  if (data.status !== "completed") completedSeen = 0;
+  // NoirFleet reset the link: ask for location again.
+  if (watching && !data.claimedBy) { stopWatch(); position = null; $("gps").className = "bad"; $("gps").textContent = "Please share your location again."; $("start").disabled = false; }
+  $("duty").hidden = false;
+  notice("");
+  const at = data.pickupAt && data.pickupAt.toDate ? data.pickupAt.toDate() : null;
+  $("service").textContent = [data.serviceType, data.vehicleNumber].filter(Boolean).join(" · ");
+  $("pickupTime").textContent = at ? at.toLocaleString("en-IN", { weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : "";
+  $("pax").textContent = data.customerName || "—";
+  $("flight").textContent = [data.flightNumber && "Flight " + data.flightNumber, data.flightTime, data.hours && data.hours + " hours"].filter(Boolean).join(" · ");
+  $("callPax").hidden = !data.customerPhone;
+  $("callPax").href = "tel:" + String(data.customerPhone || "").replace(/[^\d+]/g, "");
+  $("from").textContent = data.pickupAddress || "";
+  $("navFrom").href = maps(data.pickupLat, data.pickupLon, data.pickupAddress);
+  $("dropBox").hidden = !data.dropoffAddress;
+  $("to").textContent = data.dropoffAddress || "";
+  $("navTo").href = maps(data.dropoffLat, data.dropoffLon, data.dropoffAddress);
+  $("notes").textContent = data.notes ? "Notes: " + data.notes : "";
+  if (data.status === "completed") {
+    if (!completedSeen && data.updatedAt && data.updatedAt.toDate) completedSeen = data.updatedAt.toDate().getTime();
+    stopWatch();
+    $("gps").textContent = "Trip finished. Location sharing has stopped.";
+  }
+  render();
+}
+
+if (!token) notice("This link is not complete. Open the full link sent by NoirFleet.");
+else {
+  signInAnonymously(auth)
+    .then(() => onSnapshot(doc(db, "driverLinks", token), (snap) => (snap.exists() ? show(snap.data()) : closed()), closed))
+    .catch(() => notice("Could not connect. Check internet and reload the page."));
+}
+setInterval(render, 30000);
+</script>
+</body>
+</html>
