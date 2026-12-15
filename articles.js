@@ -21,6 +21,106 @@
    ════════════════════════════════════════════════════════════════════ */
 
 const NF_ARTICLES = [
+
+   /* ─── DECEMBER 15, 2026 — LONDON CHAUFFEUR & GROUND TRANSPORTATION ─── */
+{
+  slug: "london-chauffeur-service",
+  title: "London Car Hire, Taxi, Chauffeur & Limousine Services | Noir Fleet",
+  date: "December 15, 2026",
+  category: "London Chauffeur & Ground Transportation",
+  image: "banner.png",
+  excerpt: "Looking for a car, cab, taxi, chauffeur-driven car, limousine, airport transfer or van in London? Explore private car hire, executive travel, group transportation and chauffeur services with Noir Fleet.",
+  content: `
+<p>Finding the right <strong>car hire, cab, taxi or chauffeur service in London</strong> depends on the journey, vehicle and level of service you need. Whether you are arranging an airport pickup, a business meeting, a hotel transfer, a sightseeing day, an event journey or transport for a group, Noir Fleet provides premium chauffeur-driven ground transportation for planned journeys in London.</p>
+
+<p>From a private car with a professional chauffeur to executive vehicles, luxury cars, people carriers and vans, this guide explains the different ways to arrange <strong>London car service, private hire, taxi transfers, limousine travel and group transportation</strong>.</p>
+
+<h2>Book a car in London: private car hire and chauffeur-driven cars</h2>
+<p>If you are searching online for <strong>car booking in London, car hire with driver, private car hire, chauffeur car hire, car with driver London</strong> or a <strong>chauffeur-driven car</strong>, consider the type of journey before choosing a service. A pre-booked private car is suitable for airport journeys, hotel pickups, point-to-point transfers, hourly bookings and full-day itineraries.</p>
+<p>Noir Fleet can assist with pre-arranged chauffeur-driven transportation for individuals, families, executives and visiting business travellers. Share your pickup address, destination, date, time, passenger count and luggage requirements when requesting a quotation.</p>
+
+<h2>London taxi and cab booking</h2>
+<p>Travellers often search for a <strong>London taxi, taxi booking London, cab booking, cab service near me, private cab hire, book a cab in London</strong> or a <strong>car service in London</strong>. These terms can describe different services, from street-hail taxis and app-based rides to pre-booked private hire vehicles.</p>
+<p>If your journey needs a confirmed pickup time, a specific vehicle category, a planned itinerary or coordinated transport for several passengers, a pre-booked private transfer may be a better fit than arranging a ride at the last minute. Noir Fleet focuses on advance reservations for chauffeur-driven journeys; availability and vehicle category are confirmed when the booking is accepted.</p>
+
+<h2>Chauffeur service in London for business and executive travel</h2>
+<p>For corporate travel, search terms include <strong>London chauffeur service, executive car service London, business car hire, corporate chauffeur, executive chauffeur London, business taxi London</strong> and <strong>chauffeur hire for meetings</strong>. A pre-arranged chauffeur can help organise travel between offices, hotels, meeting venues, conference centres, private terminals and London airports.</p>
+<p>Chauffeur-driven transportation is useful for executive roadshows, multi-stop business itineraries, visiting leadership teams, client meetings, corporate hospitality and event programmes. For a coordinated itinerary, provide the full schedule and any waiting-time or multiple-stop requirements when requesting a quote.</p>
+
+<h2>Limousine hire and luxury car service in London</h2>
+<p>People looking for a <strong>limousine company in London, limo hire London, luxury car hire, luxury chauffeur service, VIP car service</strong> or <strong>premium car with driver</strong> may have different expectations depending on the occasion. A luxury sedan or SUV can be appropriate for executive arrivals, private occasions, VIP movements, hotel transfers and special events.</p>
+<p>Noir Fleet arranges premium ground transportation based on the requested vehicle class, passenger requirements, itinerary and availability. If you have a preferred vehicle or need a particular luggage capacity, mention it when enquiring. Vehicle makes and models are subject to confirmation and local availability.</p>
+
+<h2>London airport transfers: Heathrow, Gatwick and other airports</h2>
+<p>Airport transfer searches include <strong>London airport taxi, London airport transfer, Heathrow chauffeur, Heathrow car service, Gatwick airport transfer, London City Airport transfer, Stansted airport taxi, Luton airport transfer</strong> and <strong>private airport pickup London</strong>.</p>
+<p>Pre-booked airport transportation can be arranged for journeys to and from:</p>
+<ul>
+<li>Heathrow Airport (LHR)</li>
+<li>Gatwick Airport (LGW)</li>
+<li>London City Airport (LCY)</li>
+<li>Stansted Airport (STN)</li>
+<li>Luton Airport (LTN)</li>
+<li>Southend Airport (SEN)</li>
+</ul>
+<p>When requesting an airport pickup, provide the airport, airline and flight number, arrival date and time, terminal if known, passenger count, luggage details and destination address. Flight monitoring, meet-and-greet arrangements, waiting time and other airport services should be confirmed as part of the booking.</p>
+
+<h2>Van hire, MPV and group transportation in London</h2>
+<p>For families, colleagues, event teams and travellers with additional luggage, searches may include <strong>van hire with driver London, minivan hire, MPV hire, people carrier with driver, 7 seater car hire, 8 seater taxi, group airport transfer, passenger van hire</strong> and <strong>minibus with driver</strong>.</p>
+<p>A van or MPV can help keep a group together and provide additional passenger or luggage capacity compared with a standard sedan. For larger groups or organised movements, ask about suitable passenger vehicles and coach transportation. The right option depends on the number of passengers, luggage volume, route and access requirements.</p>
+
+<h2>Hourly chauffeur hire, daily car hire and full-day disposal</h2>
+<p>Not every journey is a single transfer. If you need a vehicle to remain available, you may be searching for <strong>hourly chauffeur hire London, chauffeur by the hour, daily chauffeur service, full-day car hire with driver, car disposal London</strong> or <strong>chauffeur for the day</strong>.</p>
+<p>Hourly and full-day arrangements can be useful for business schedules, shopping, sightseeing, roadshows, event attendance and multi-stop itineraries. Include your expected start and finish times, approximate route, stops and any flexibility in the schedule so the service can be quoted accurately.</p>
+
+<h2>Hotel transfers, events, exhibitions and private occasions</h2>
+<p>London visitors may also search for <strong>hotel transfer London, hotel chauffeur service, event transportation London, conference transport, exhibition transfer, wedding car hire, VIP transport, private driver London</strong> and <strong>chauffeur for special occasions</strong>.</p>
+<p>Pre-arranged transportation can connect airports, hotels, offices, conference venues, exhibition centres, restaurants and event locations. For group or event movements, share the number of passengers, vehicle requirements, pickup windows and venue access instructions. For wedding or special-occasion journeys, confirm the service format and vehicle preference in advance.</p>
+
+<h2>How to book a London car or chauffeur service</h2>
+<ol>
+<li><strong>Choose the service:</strong> airport transfer, point-to-point car, taxi-style private transfer, chauffeur by the hour, full-day service or group transportation.</li>
+<li><strong>Share journey details:</strong> pickup and drop-off addresses, date, pickup time and any intermediate stops.</li>
+<li><strong>Confirm passengers and luggage:</strong> include child seats or accessibility requirements if applicable.</li>
+<li><strong>Select a vehicle category:</strong> sedan, executive or luxury car, SUV, MPV, van or coach, subject to availability.</li>
+<li><strong>Review the quotation:</strong> confirm inclusions, waiting time, parking, tolls, additional stops, overtime and cancellation terms.</li>
+<li><strong>Receive booking confirmation:</strong> the reservation is confirmed once the details and service availability have been agreed.</li>
+</ol>
+
+<h2>Why arrange your London transportation with Noir Fleet?</h2>
+<p>Noir Fleet provides premium chauffeur-driven ground transportation for corporate travellers, executives, VIPs, private clients and event movements. Our approach centres on advance planning, clear journey coordination and a suitable vehicle category for each booking.</p>
+<ul>
+<li>Pre-arranged airport, hotel, business and point-to-point transfers.</li>
+<li>Executive and premium chauffeur-driven car arrangements.</li>
+<li>Hourly and full-day transportation requests.</li>
+<li>Vehicle options for individuals, families and groups, subject to local availability.</li>
+<li>Coordinated transportation for meetings, events and multi-stop itineraries.</li>
+<li>A central reservation contact for enquiries and booking coordination.</li>
+</ul>
+<p>Service availability, vehicle allocation, journey terms and local operating arrangements are confirmed for each request. Noir Fleet does not represent itself as a London black-cab operator or a local taxi licensing authority; this page describes pre-booked private and chauffeur-driven transportation enquiries.</p>
+
+<h2>Request a London car, cab, taxi, van or chauffeur quotation</h2>
+<p>Whether you need a <strong>car hire in London, private taxi, cab booking, chauffeur-driven vehicle, limousine service, airport transfer, executive car, van with driver or group transport</strong>, send your journey requirements to Noir Fleet.</p>
+<p>Email: <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a></p>
+<p>To help us respond, include your travel date, pickup and drop-off locations, passenger count, luggage details, preferred vehicle category and whether you need a one-way transfer, return journey, hourly booking or full-day service.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Can I book a chauffeur-driven car in London?</h3>
+<p>You can send Noir Fleet your London journey details for a pre-booked chauffeur-driven car quotation. Vehicle category and availability are confirmed during the reservation process.</p>
+<h3>Can I book a taxi or cab in London in advance?</h3>
+<p>This page is for pre-arranged private and chauffeur-driven transportation enquiries. If you specifically need a licensed London black cab or an immediate street-hail taxi, use an appropriate local taxi provider.</p>
+<h3>Do you arrange Heathrow and Gatwick airport transfers?</h3>
+<p>You can request pre-booked transfers to or from Heathrow, Gatwick and other London-area airports. Share your flight details, terminal if known, passenger count and destination.</p>
+<h3>Can I hire a van or MPV with a driver in London?</h3>
+<p>You can enquire about van and MPV transportation for families, groups and travellers with additional luggage. The suitable vehicle depends on passenger and luggage capacity and availability.</p>
+<h3>Can I book a chauffeur for several hours or a full day?</h3>
+<p>Hourly and full-day requests can be quoted based on the required duration, itinerary, stops, vehicle category and local availability.</p>
+<h3>Do you provide luxury and executive car services?</h3>
+<p>Noir Fleet accepts enquiries for premium and executive chauffeur-driven transportation. Specify your preferred category and any vehicle requirements when requesting a quotation.</p>
+<h3>How do I get a quote?</h3>
+<p>Email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a> with your date, times, route, passenger and luggage details, and preferred service type.</p>
+  `
+},
+
    
      /* ─── DECEMBER 15, 2026 — HONG KONG CHAUFFEUR SERVICE ─── */
   {
