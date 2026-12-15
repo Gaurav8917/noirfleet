@@ -22,6 +22,206 @@
 
 const NF_ARTICLES = [
 
+   /* ─── DECEMBER 16, 2026 — SEOUL CHAUFFEUR & GROUND TRANSPORTATION ─── */
+{
+  slug: "seoul-chauffeur-service-car-hire",
+  title: "Seoul Chauffeur Service, Car Hire, Taxi & Private Transfers | Noir Fleet",
+  date: "December 16, 2026",
+  category: "Seoul Chauffeur & Ground Transportation",
+  image: "banner.png",
+  excerpt: "Explore Seoul car hire, private taxi and cab bookings, chauffeur-driven cars, limousine services, airport transfers, executive travel and van transportation.",
+  content: `
+<p>Explore Seoul car hire, private taxi and cab bookings, chauffeur-driven cars, limousine services, airport transfers, executive travel and van transportation.</p>
+<h2>Seoul car hire and private car booking</h2>
+<p>Planning a journey in Seoul and searching for <strong>car hire Seoul, Seoul car rental, private car hire, car booking Seoul</strong> or a <strong>car with driver in Seoul</strong>? The right option depends on whether you need a single transfer, a vehicle for several hours, executive transportation or a larger vehicle for a group.</p>
+<p>Noir Fleet accepts enquiries for pre-arranged chauffeur-driven ground transportation. Share your route, date, pickup time, passenger count and luggage requirements so the appropriate service and vehicle category can be reviewed.</p>
+<h2>Seoul taxi, cab and private hire searches</h2>
+<p>Common searches include <strong>Seoul taxi service, book a taxi Seoul, Seoul cab booking, private taxi Seoul, Seoul car service</strong> and <strong>airport taxi Seoul</strong>. These phrases can refer to different local transport options, including licensed taxis, app-based rides and pre-booked private vehicles.</p>
+<p>If you need a confirmed pickup, a planned itinerary, multiple stops or coordinated transport for business guests, a pre-booked private transfer may suit your requirements. Noir Fleet focuses on advance reservation enquiries and does not present itself as a Seoul street-hail taxi operator.</p>
+<h2>Chauffeur-driven cars and executive transportation</h2>
+<p>For business travel, visitors often search for <strong>Seoul chauffeur service, chauffeur-driven car Seoul, executive car service Seoul, business chauffeur Seoul</strong> and <strong>corporate transportation Seoul</strong>. Pre-arranged chauffeur transportation can connect hotels, offices, meeting locations, conference venues and airports.</p>
+<p>It can be requested for executive meetings, roadshows, client visits, multi-stop itineraries and visiting leadership teams. Include your schedule and any waiting-time requirements when asking for a quotation.</p>
+<h2>Luxury car hire and limousine service in Seoul</h2>
+<p>Searches such as <strong>Seoul limousine service, limo hire Seoul, luxury car hire Seoul, VIP car service Seoul</strong> and <strong>premium chauffeur Seoul</strong> usually indicate a preference for a higher-comfort vehicle and a pre-planned service.</p>
+<p>Tell us the vehicle class you prefer, the occasion, passenger count and luggage volume. Specific makes and models should only be treated as confirmed once availability has been checked for the requested date and location.</p>
+<h2>Van hire, MPV and group transportation</h2>
+<p>For families, colleagues and event teams, relevant searches include <strong>Seoul van hire with driver, minivan hire Seoul, MPV with driver Seoul, group airport transfer Seoul, passenger van hire</strong> and <strong>minibus hire Seoul</strong>.</p>
+<p>A van or MPV may be suitable when a sedan does not provide enough passenger or luggage capacity. Larger group movements may require a minibus or coach arrangement. The correct category depends on passenger numbers, bags, route and local availability.</p>
+<h2>Hourly chauffeur and daily car hire</h2>
+<p>Not every booking is a point-to-point trip. Visitors also search for <strong>hourly chauffeur Seoul, chauffeur by the hour, daily car hire with driver Seoul, full-day chauffeur Seoul</strong> and <strong>private driver for a day Seoul</strong>.</p>
+<p>These arrangements may suit sightseeing schedules, shopping, business appointments, multi-stop days and event programmes. Provide the planned start and finish times, approximate itinerary and expected stops for an accurate quotation.</p>
+<h2>How to request a Seoul transportation quotation</h2>
+<ol><li><strong>Choose the service:</strong> airport transfer, point-to-point journey, hourly chauffeur, full-day service or group transportation.</li><li><strong>Share the route:</strong> pickup and drop-off addresses, date, pickup time and intermediate stops.</li><li><strong>Confirm passenger and luggage details:</strong> include child-seat or accessibility requirements where applicable.</li><li><strong>State the vehicle preference:</strong> sedan, executive or luxury car, SUV, MPV, van or coach.</li><li><strong>Review the quotation:</strong> confirm inclusions, waiting time, parking, tolls, overtime and cancellation terms.</li></ol>
+<p>Send enquiries to <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>.</p>
+<h2>Frequently asked questions about Seoul car services</h2>
+<h3>Can I book a chauffeur-driven car in Seoul?</h3><p>You can send Noir Fleet your itinerary for a pre-arranged chauffeur-driven transportation quotation. Service and vehicle availability are confirmed during booking.</p>
+<h3>Can I request a taxi or cab in Seoul?</h3><p>This page covers advance enquiries for private and chauffeur-driven transportation, not immediate street-hail taxi dispatch. For a local licensed taxi, use an appropriate local taxi provider.</p>
+<h3>Can I arrange a van with a driver in Seoul?</h3><p>You can enquire about van or MPV transportation for groups and additional luggage. Capacity and availability must be confirmed for your journey.</p>
+<h3>Can I book a car by the hour or for a full day?</h3><p>Hourly and full-day requests can be quoted based on duration, route, stops, vehicle category and local availability.</p>
+<h3>How do I get a quote?</h3><p>Email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a> with your date, route, passenger count, luggage and preferred service.</p>
+<h2>Contact Noir Fleet</h2><p>For enquiries and reservations, email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>.</p>
+  `
+},
+
+/* ─── DECEMBER 17, 2026 — SEOUL AIRPORT TRANSFERS ─── */
+{
+  slug: "seoul-incheon-gimpo-airport-transfers",
+  title: "Seoul Airport Transfers: Incheon ICN & Gimpo GMP Chauffeur Service | Noir Fleet",
+  date: "December 17, 2026",
+  category: "Seoul Airport Transfers",
+  image: "banner.png",
+  excerpt: "Plan a private Seoul airport transfer to or from Incheon International Airport (ICN) and Gimpo International Airport (GMP), with chauffeur-driven car, executive vehicle and group transport enquiries.",
+  content: `
+<p>Plan a private Seoul airport transfer to or from Incheon International Airport (ICN) and Gimpo International Airport (GMP), with chauffeur-driven car, executive vehicle and group transport enquiries.</p>
+<h2>Seoul airport transfer and private airport car service</h2>
+<p>Arriving in South Korea and searching for a <strong>Seoul airport transfer, Seoul airport taxi, private airport car Seoul, airport chauffeur Seoul</strong> or <strong>airport pickup with driver</strong>? A pre-arranged transfer helps you plan the journey between the airport and your hotel, office, residence or meeting location.</p>
+<p>Noir Fleet accepts advance enquiries for chauffeur-driven airport transportation. Share your flight information, arrival date, passenger count, luggage and destination to check suitable arrangements.</p>
+<h2>Incheon International Airport (ICN) transfers</h2>
+<p><strong>Incheon International Airport (ICN)</strong> is a major international gateway serving Seoul and the surrounding region. Search phrases include <strong>Incheon Airport transfer, ICN airport chauffeur, Incheon airport car service, Incheon airport taxi booking</strong> and <strong>private transfer from Incheon to Seoul</strong>.</p>
+<p>When requesting a pickup, provide your flight number, arrival date and scheduled time, terminal if known, passenger count, luggage quantity and final destination. Confirm the meeting point, waiting-time policy and any meet-and-greet service before travel.</p>
+<h2>Gimpo International Airport (GMP) transfers</h2>
+<p>For domestic and selected international journeys, travellers may search for <strong>Gimpo Airport transfer, GMP airport taxi, Gimpo chauffeur service, private car from Gimpo Airport</strong> and <strong>Gimpo airport pickup Seoul</strong>.</p>
+<p>Include your airline and flight number, terminal if known, pickup time and destination. If you are connecting between Gimpo and another transport hub or airport, provide the full itinerary so the transfer timing can be assessed.</p>
+<h2>Airport taxi, cab and chauffeur-driven car options</h2>
+<p>People often compare <strong>Seoul airport taxi, airport cab Seoul, private airport transfer, executive airport car, luxury airport chauffeur</strong> and <strong>airport limousine service</strong>. The best fit depends on your group size, luggage, schedule and preferred level of service.</p>
+<p>A sedan may suit an individual or small party with standard luggage. An SUV, MPV or van may be more appropriate for families, larger groups or additional bags. Vehicle capacity and availability should be confirmed before the booking is accepted.</p>
+<h2>Business, VIP and group airport transportation</h2>
+<p>Airport journeys may be part of a wider corporate itinerary. Search terms include <strong>Seoul business airport transfer, executive airport pickup Seoul, VIP airport transportation, corporate airport transfer</strong> and <strong>group airport transfer Seoul</strong>.</p>
+<p>For delegations or teams arriving on different flights, share each flight schedule, passenger list, destination and preferred vehicle plan. Coordinated reservations can be reviewed around the arrival sequence, subject to availability.</p>
+<h2>What information to provide when booking</h2>
+<ul><li>Airport name and flight number.</li><li>Arrival or departure date and local time.</li><li>Terminal and meeting-point preference, if known.</li><li>Pickup and drop-off addresses.</li><li>Number of passengers and amount of luggage.</li><li>Preferred vehicle category and any special requirements.</li></ul>
+<p>For departures, also provide the flight departure time and your preferred pickup time. Allow appropriate journey and airport check-in time; the required pickup time depends on traffic, airline guidance and your own travel plans.</p>
+<h2>Request a Seoul airport transfer quotation</h2>
+<p>For an Incheon or Gimpo airport transfer enquiry, email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>. Include your flight details and destination so the service can be reviewed.</p>
+<h2>Airport transfer FAQs</h2>
+<h3>Do you arrange transfers from Incheon Airport to Seoul?</h3><p>You can enquire about a pre-arranged private transfer from ICN to a Seoul destination. Availability and terms are confirmed for the requested date.</p>
+<h3>Can I book a transfer from Gimpo Airport?</h3><p>Yes, you can submit a GMP airport transfer enquiry with your flight and destination details for review.</p>
+<h3>Can I request a van for airport luggage?</h3><p>Include passenger numbers and luggage quantity. A van or MPV may be considered if available and suitable for the group.</p>
+<h3>Is flight tracking or meet and greet included?</h3><p>Do not assume these services are included automatically. Ask for them specifically and confirm the agreed arrangements in your quotation.</p>
+<h2>Contact Noir Fleet</h2><p>For enquiries and reservations, email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>.</p>
+  `
+},
+
+/* ─── DECEMBER 18, 2026 — SEOUL CORPORATE & EXECUTIVE TRAVEL ─── */
+{
+  slug: "seoul-corporate-executive-transportation",
+  title: "Seoul Corporate Transportation & Executive Chauffeur Services | Noir Fleet",
+  date: "December 18, 2026",
+  category: "Seoul Corporate & Executive Travel",
+  image: "banner.png",
+  excerpt: "Explore pre-arranged executive car services, corporate chauffeur bookings, business transfers, roadshow transportation and group travel arrangements in Seoul.",
+  content: `
+<p>Explore pre-arranged executive car services, corporate chauffeur bookings, business transfers, roadshow transportation and group travel arrangements in Seoul.</p>
+<h2>Corporate transportation in Seoul</h2>
+<p>Business travellers searching for <strong>Seoul corporate transportation, corporate car service Seoul, business car hire Seoul</strong> or <strong>company chauffeur service</strong> need transport that fits a working itinerary. Pre-arranged ground transportation can connect airports, hotels, offices, meeting venues and event locations.</p>
+<p>Noir Fleet accepts enquiries for corporate and executive chauffeur-driven transportation, including point-to-point journeys and planned multi-stop schedules. Share the itinerary and passenger requirements so the appropriate vehicle category and arrangements can be reviewed.</p>
+<h2>Executive chauffeur and business car service</h2>
+<p>Related searches include <strong>Seoul executive car service, executive chauffeur Seoul, business chauffeur, chauffeur-driven car for executives</strong> and <strong>private driver for business meetings</strong>.</p>
+<p>These services may be requested for visiting executives, leadership teams, client meetings, investor visits, office transfers and business hospitality. Include meeting addresses, appointment times, waiting periods and any return journey requirements.</p>
+<h2>Corporate airport pickups and hotel transfers</h2>
+<p>For arriving business guests, common searches include <strong>Seoul corporate airport transfer, Incheon executive airport pickup, Gimpo business transfer, hotel chauffeur Seoul</strong> and <strong>airport car service for executives</strong>.</p>
+<p>Provide flight details, hotel or office address, passenger count and luggage information. If several colleagues are arriving separately, provide the flight schedule for each passenger or group.</p>
+<h2>Roadshows, multi-stop itineraries and hourly bookings</h2>
+<p>Corporate teams may need <strong>Seoul roadshow transportation, hourly chauffeur Seoul, full-day executive car hire, business itinerary car service</strong> or <strong>chauffeur for multiple meetings</strong>.</p>
+<p>For a roadshow or multi-stop day, share the complete schedule, locations, expected waiting time and any timing constraints. An hourly or full-day arrangement may be considered where available and suitable for the itinerary.</p>
+<h2>Executive sedans, SUVs and group vehicles</h2>
+<p>Vehicle searches may include <strong>executive sedan hire Seoul, luxury car with driver Seoul, business SUV hire, MPV hire with driver</strong> and <strong>corporate van transportation</strong>.</p>
+<p>Choose a vehicle category based on passenger numbers, luggage, comfort requirements and the nature of the journey. For larger teams, ask about van, MPV or coach options. Specific vehicle models are subject to confirmation and local availability.</p>
+<h2>Planning a corporate transportation booking</h2>
+<ol><li>Nominate a travel coordinator or booking contact.</li><li>Provide dates, pickup windows and all addresses.</li><li>List passenger names or group sizes as needed for coordination.</li><li>Specify vehicle categories and luggage requirements.</li><li>Identify waiting time, multiple stops and schedule changes.</li><li>Confirm quotation terms, payment arrangements and cancellation policy.</li></ol>
+<h2>Request a corporate travel quotation</h2>
+<p>For Seoul corporate transportation enquiries, email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>. Include the itinerary, passenger count, preferred vehicle categories and whether you require transfers, hourly service or full-day transportation.</p>
+<h2>Corporate chauffeur FAQs</h2>
+<h3>Can I arrange transportation for several business meetings?</h3><p>Submit the full itinerary, stops and expected waiting periods for an hourly or full-day service quotation, subject to availability.</p>
+<h3>Can you coordinate airport pickups for a visiting team?</h3><p>You can submit the flight schedule and group details for a coordinated airport transportation enquiry.</p>
+<h3>Can corporate bookings include sedans and vans?</h3><p>State the required passenger and luggage capacity. Suitable vehicle categories are confirmed based on availability.</p>
+<h3>How do I request a corporate quotation?</h3><p>Email reservations@noirfleet.com with dates, routes, timings, passenger details and vehicle preferences.</p>
+<h2>Contact Noir Fleet</h2><p>For enquiries and reservations, email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>.</p>
+  `
+},
+
+/* ─── DECEMBER 19, 2026 — SEOUL EVENTS & GROUP TRANSPORTATION ─── */
+{
+  slug: "seoul-event-exhibition-conference-transport",
+  title: "Seoul Event, Exhibition & Conference Transportation | Chauffeur & Group Transfers",
+  date: "December 19, 2026",
+  category: "Seoul Events & Group Transportation",
+  image: "banner.png",
+  excerpt: "Arrange pre-planned chauffeur-driven transportation for conferences, exhibitions, business events, delegates, speakers, VIP guests and event teams in Seoul.",
+  content: `
+<p>Arrange pre-planned chauffeur-driven transportation for conferences, exhibitions, business events, delegates, speakers, VIP guests and event teams in Seoul.</p>
+<h2>Event transportation in Seoul</h2>
+<p>Organising transport for a conference, exhibition, corporate event or private function in Seoul involves more than booking a single car. Search terms include <strong>Seoul event transportation, event car hire Seoul, conference transport Seoul, exhibition transportation Seoul</strong> and <strong>chauffeur service for events</strong>.</p>
+<p>Noir Fleet accepts enquiries for pre-arranged ground transportation for event organisers, corporate teams, speakers, delegates and private clients. Share the event dates, venue, passenger numbers and movement schedule to review suitable arrangements.</p>
+<h2>Exhibition and conference transfers</h2>
+<p>Visitors and organisers may search for <strong>Seoul exhibition transfer, conference chauffeur Seoul, trade show transportation, business event car service</strong> and <strong>delegate transport Seoul</strong>.</p>
+<p>Transportation can be planned between airports, hotels, offices, meeting locations and event venues. For multi-day events, provide daily pickup windows and the expected number of passengers so the transport plan can be assessed.</p>
+<h2>VIP, speaker and executive transportation</h2>
+<p>Relevant searches include <strong>VIP transportation Seoul, speaker car service, executive chauffeur for conference, guest transportation Seoul</strong> and <strong>luxury car hire for events</strong>.</p>
+<p>For speaker or VIP movements, specify the required arrival time, itinerary, point of contact, vehicle category and any privacy or coordination requirements. Confirm all arrangements in advance with the reservation team.</p>
+<h2>Group transfers, vans and coaches</h2>
+<p>For event teams and delegates, searchers may need <strong>group transportation Seoul, event van hire with driver, conference shuttle alternatives, minibus hire Seoul, coach hire Seoul</strong> or <strong>group airport transfers</strong>.</p>
+<p>Share the number of passengers per movement, luggage requirements, pickup locations and time windows. A sedan, SUV, MPV, van or coach may be considered depending on the group size and local availability. Do not assume a scheduled shuttle service is provided unless expressly confirmed.</p>
+<h2>Airport, hotel and venue movement planning</h2>
+<p>Event itineraries often combine <strong>Incheon Airport transfers, Gimpo Airport pickups, Seoul hotel transfers, venue transfers</strong> and <strong>daily chauffeur service</strong>. A clear movement sheet helps identify overlapping pickups, waiting periods and vehicle capacity needs.</p>
+<p>For each movement, provide the pickup address, destination, date, pickup time, passenger count, luggage details and a contact person. Include venue access or loading instructions supplied by the organiser.</p>
+<h2>How to plan event transportation</h2>
+<ol><li>Confirm event dates, venue addresses and operating hours.</li><li>Estimate passenger numbers and movement peaks.</li><li>Separate airport arrivals, hotel transfers and venue journeys.</li><li>Choose vehicle categories based on passenger and luggage capacity.</li><li>Prepare a daily schedule with pickup windows and contact details.</li><li>Confirm service scope, waiting time, overtime and cancellation terms.</li></ol>
+<h2>Request an event transportation quotation</h2>
+<p>Email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a> with your event dates, venues, passenger estimates, movement schedule and vehicle requirements. Early enquiries are helpful for multi-day or multi-vehicle programmes.</p>
+<h2>Event transportation FAQs</h2>
+<h3>Can you arrange transport for conference delegates?</h3><p>You can submit delegate numbers, routes and timings for a group transportation enquiry, subject to availability.</p>
+<h3>Can I request VIP or speaker transfers?</h3><p>Provide the individual itinerary, pickup time, destination and vehicle preference for review.</p>
+<h3>Do you provide event shuttle buses?</h3><p>Do not assume a shuttle operation is available. Specify the required frequency, route, capacity and operating hours so the request can be assessed.</p>
+<h3>Can airport and hotel transfers be included?</h3><p>Yes, include airport arrivals, hotel addresses and event venue movements in the itinerary you submit.</p>
+<h2>Contact Noir Fleet</h2><p>For enquiries and reservations, email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>.</p>
+  `
+},
+
+/* ─── DECEMBER 20, 2026 — SEOUL LUXURY & LIMOUSINE SERVICES ─── */
+{
+  slug: "seoul-luxury-limousine-executive-car-hire",
+  title: "Seoul Luxury Car Hire, Limousine & Executive Chauffeur Guide | Noir Fleet",
+  date: "December 20, 2026",
+  category: "Seoul Luxury & Limousine Services",
+  image: "banner.png",
+  excerpt: "A guide to Seoul luxury car hire, limousine and limo service searches, executive chauffeur-driven sedans, SUVs, private drivers and premium group transportation.",
+  content: `
+<p>A guide to Seoul luxury car hire, limousine and limo service searches, executive chauffeur-driven sedans, SUVs, private drivers and premium group transportation.</p>
+<h2>Luxury car hire in Seoul</h2>
+<p>Travellers searching for <strong>luxury car hire Seoul, Seoul luxury car rental, premium car with driver Seoul</strong> or <strong>luxury chauffeur service</strong> may be planning an executive visit, private occasion, airport arrival or special itinerary.</p>
+<p>Noir Fleet accepts enquiries for pre-arranged premium chauffeur-driven ground transportation. Share your dates, route, passenger count and vehicle preference to check what can be arranged for your journey.</p>
+<h2>Seoul limousine and limo service searches</h2>
+<p>Common search phrases include <strong>Seoul limousine service, limo hire Seoul, limousine company Seoul, Seoul limo car, private limousine with driver</strong> and <strong>VIP limousine service</strong>.</p>
+<p>People use the word limousine for different premium vehicle and chauffeur arrangements. When requesting a quote, describe the vehicle style or category you have in mind rather than relying on the word alone. Confirm the exact vehicle, passenger capacity and service terms before booking.</p>
+<h2>Executive sedan and luxury chauffeur service</h2>
+<p>For business and formal travel, searches may include <strong>Seoul executive sedan hire, executive chauffeur Seoul, business luxury car service, premium airport chauffeur</strong> and <strong>private executive car</strong>.</p>
+<p>A pre-arranged executive vehicle may suit airport transfers, hotel-to-office journeys, meetings, roadshows, corporate hospitality and multi-stop schedules. Provide the itinerary and any waiting-time requirements in advance.</p>
+<h2>Luxury SUV, MPV and premium group travel</h2>
+<p>Not every premium journey requires a sedan. Search terms such as <strong>luxury SUV hire Seoul, premium SUV with driver, luxury MPV Seoul, VIP van hire</strong> and <strong>premium group transfer</strong> may be relevant when passengers need additional room or luggage capacity.</p>
+<p>State the number of passengers, luggage volume and any special requirements. Vehicle type and availability are confirmed individually; do not assume a particular make or model until it is confirmed in writing.</p>
+<h2>Private driver for hourly and full-day journeys</h2>
+<p>Visitors may also search for <strong>private driver Seoul, hire a driver for a day Seoul, hourly luxury chauffeur, full-day limousine hire</strong> and <strong>chauffeur by the hour Seoul</strong>.</p>
+<p>Hourly or full-day service can be requested for shopping, sightseeing, business appointments, private events and multi-stop itineraries. Include the planned schedule, start and finish times, and any flexibility needed.</p>
+<h2>Airport, hotel and special occasion transportation</h2>
+<p>Luxury transportation enquiries may involve <strong>Incheon airport luxury transfer, Gimpo airport chauffeur, Seoul hotel limousine, VIP airport pickup, wedding car service</strong> and <strong>special occasion chauffeur</strong>.</p>
+<p>Provide the airport or hotel address, flight or event details, pickup time, passenger count and vehicle preference. For special occasions, confirm any presentation, waiting-time or itinerary requirements before the date.</p>
+<h2>How to choose the right premium vehicle</h2>
+<ul><li><strong>Executive sedan:</strong> often suitable for an individual or small party.</li><li><strong>Luxury sedan:</strong> consider for premium individual or executive travel.</li><li><strong>SUV:</strong> consider where additional passenger or luggage room is needed.</li><li><strong>MPV or van:</strong> consider for families and small groups.</li><li><strong>Coach:</strong> consider for larger organised groups, subject to local availability.</li></ul>
+<p>These are general selection guidelines. Actual capacity, vehicle specification and availability must be checked for the requested journey.</p>
+<h2>Request a Seoul luxury car quotation</h2>
+<p>For luxury car hire, limousine or executive chauffeur enquiries in Seoul, email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>. Include your date, route, passenger and luggage details, preferred vehicle class and whether you need a transfer, hourly booking or full-day service.</p>
+<h2>Luxury chauffeur FAQs</h2>
+<h3>Can I book a luxury chauffeur-driven car in Seoul?</h3><p>Send your requirements for a pre-arranged premium transportation quotation. Availability and exact vehicle details are confirmed before booking.</p>
+<h3>Does limousine hire always mean a stretch limousine?</h3><p>No. The term is used broadly in online searches. Specify the vehicle style and capacity you require, then confirm the actual vehicle offered.</p>
+<h3>Can I hire a luxury SUV with a driver?</h3><p>You can request a luxury SUV category and provide passenger and luggage details. Availability is confirmed for the date and route.</p>
+<h3>Can I arrange a private driver for a full day?</h3><p>Full-day requests can be reviewed based on schedule, duration, stops, vehicle category and local availability.</p>
+<h3>How do I request a quote?</h3><p>Email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a> with your itinerary and vehicle preference.</p>
+<h2>Contact Noir Fleet</h2><p>For enquiries and reservations, email <a href="mailto:reservations@noirfleet.com">reservations@noirfleet.com</a>.</p>
+  `
+},
+
+
    /* ─── DECEMBER 15, 2026 — LONDON CHAUFFEUR & GROUND TRANSPORTATION ─── */
 {
   slug: "london-chauffeur-service",
