@@ -275,7 +275,7 @@
       '</div>' +
       '<div class="footer-bottom">' +
         '<p>© <span id="curYear"></span> NoirFleet. All rights reserved.</p>' +
-        '<p class="muted">Serving the world\'s most prestigious events since 2018</p>' +
+        '<p class="muted">Serving the world\'s most prestigious events since 2015</p>' +
       '</div>' +
     '</footer>';
 
