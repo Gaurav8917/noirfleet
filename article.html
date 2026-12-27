@@ -9,7 +9,7 @@
   <meta name="description" content="NoirFleet provides premium chauffeur and luxury transport services worldwide — airport transfers, corporate travel, weddings and VIP event transport.">
   <meta name="robots" content="index,follow">
   <meta name="author" content="NoirFleet">
-  <link rel="canonical" href="https://www.noirfleet.com/article.html">
+  <!-- The canonical URL is set once from the validated article slug. -->
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
@@ -25,29 +25,57 @@
   <meta name="twitter:description" content="NoirFleet provides premium chauffeur and luxury transport services worldwide.">
   <meta name="twitter:image" content="https://www.noirfleet.com/banner.png">
 
-  <!-- JSON-LD: Article + BreadcrumbList — overwritten by JS -->
-  <script type="application/ld+json" id="article-schema">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "name": "NoirFleet Journal",
-    "publisher": {
-      "@type": "Organization",
-      "name": "NoirFleet",
-      "logo": { "@type": "ImageObject", "url": "https://www.noirfleet.com/logo.jpg" }
+  <!-- Organization is constant; Article and BreadcrumbList are generated for the actual article. -->
+  <script type="application/ld+json" id="organization-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.noirfleet.com/#organization",
+  "name": "Noir Fleet",
+  "alternateName": [
+    "NoirFleet",
+    "NoirFleet Premium Chauffeur Service"
+  ],
+  "url": "https://www.noirfleet.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.noirfleet.com/logo.jpg"
+  },
+  "image": "https://www.noirfleet.com/banner.png",
+  "description": "Women-owned luxury ground transportation company established in 2015, arranging worldwide chauffeur services for private and corporate clients.",
+  "foundingDate": "2015",
+  "email": "reservations@noirfleet.com",
+  "telephone": [
+    "+1-350-238-1309",
+    "+91-7203070345"
+  ],
+  "areaServed": "Worldwide",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+1-350-238-1309",
+      "contactType": "reservations",
+      "availableLanguage": [
+        "English"
+      ],
+      "areaServed": "Worldwide",
+      "email": "reservations@noirfleet.com"
+    },
+    {
+      "@type": "ContactPoint",
+      "telephone": "+91-7203070345",
+      "contactType": "reservations",
+      "availableLanguage": [
+        "English"
+      ],
+      "areaServed": "Worldwide",
+      "email": "reservations@noirfleet.com"
     }
-  }
+  ]
+}
   </script>
-  <script type="application/ld+json" id="breadcrumb-schema">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.noirfleet.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://www.noirfleet.com/blog.html" }
-    ]
-  }
-  </script>
+  <script type="application/ld+json" id="article-schema">{}</script>
+  <script type="application/ld+json" id="breadcrumb-schema">{}</script>
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
@@ -340,7 +368,7 @@
 <body data-page="article">
 
   <div id="site-header"></div>
-  <div id="article-root"></div>
+  <div id="article-root" role="main"><noscript><div class="not-found"><h1>Travel Journal</h1><p>JavaScript is required to display this legacy article page. Visit our <a href="blog.html">Travel Journal</a> for all available articles.</p></div></noscript></div>
   <div id="site-footer"></div>
 
   <script src="articles.js"></script>
@@ -350,13 +378,78 @@
 
     var BASE_URL = 'https://www.noirfleet.com/';
 
+    /* Standalone article URLs verified live on 28 December 2026.
+       Add a slug here only after its matching .html page is live and self-canonical.
+       Other articles retain their working query-string URLs. */
+    var STATIC_ARTICLE_SLUGS = new Set([
+      "5-things-to-check-before-booking-airport-chauffeur",
+      "afcon-2027-chauffeur-transport-guide-kenya-tanzania-uganda",
+      "ahmedabad-to-mumbai-cab-service",
+      "asia-events-2026-foreign-delegation-transport-guide",
+      "bangalore-to-mysore-cab-service",
+      "cab-chauffeur-service-bangalore",
+      "cab-chauffeur-service-chennai",
+      "cab-chauffeur-service-delhi-ncr",
+      "cab-chauffeur-service-hyderabad",
+      "cab-chauffeur-service-mumbai",
+      "cab-chauffeur-service-pune",
+      "cab-chauffeur-service-shanghai",
+      "chauffeur-service-rwanda-tanzania-east-africa",
+      "corporate-transportation-solutions-india",
+      "delhi-to-agra-cab-service",
+      "delhi-to-jaipur-cab-service",
+      "door-to-door-luxury-travel-experience-guide",
+      "fifa-womens-world-cup-brazil-2027-chauffeur-transportation",
+      "fifa-world-cup-2026-airport-transfers-and-host-city-transport",
+      "fifa-world-cup-2026-ground-transportation-guide",
+      "how-much-does-a-chauffeur-service-cost-2026-pricing-guide",
+      "indian-pharma-companies-travel",
+      "mumbai-to-pune-cab-service",
+      "noir-fleet-sports-tourism-limited-partnership-africa",
+      "premium-airport-transfer-vs-regular-taxi",
+      "self-drive-vs-chauffeur-driven-car-india",
+      "singapore-corporate-transportation-events",
+      "sports-tourism-ground-transportation-global-opportunity-2026-27",
+      "ultra-premium-travel-india-private-jet-chauffeur-guide",
+      "usa-chauffeur-service-black-car-airport-transfers",
+      "web-summit-lisbon-2026-transportation-guide",
+      "world-economic-forum-2027-davos-chauffeur-service"
+]);
+
+    function articlePath(value) {
+      var key = String(value || '');
+      return STATIC_ARTICLE_SLUGS.has(key)
+        ? encodeURIComponent(key) + '.html'
+        : 'article.html?slug=' + encodeURIComponent(key);
+    }
+    function setCanonical(url) {
+      var el = document.querySelector('link[rel="canonical"]');
+      if (!el) {
+        el = document.createElement('link');
+        el.setAttribute('rel', 'canonical');
+        document.head.appendChild(el);
+      }
+      el.setAttribute('href', url);
+    }
+    function isoDate(value) {
+      var raw = String(value || '').trim();
+      if (!raw) return null;
+      var match = raw.match(/^(?:Updated\s+)?([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})$/i);
+      if (match) {
+        var months = ['january','february','march','april','may','june','july','august','september','october','november','december'];
+        var month = months.findIndex(function(m) { return m === match[1].toLowerCase() || m.slice(0,3) === match[1].toLowerCase(); });
+        if (month < 0) return null;
+        raw = match[3] + '-' + String(month+1).padStart(2,'0') + '-' + String(match[2]).padStart(2,'0');
+      }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(raw)) return null;
+      var d = new Date(raw+'T00:00:00Z');
+      return isNaN(d.getTime()) || d.toISOString().slice(0,10)!==raw ? null : raw;
+    }
+
     /* ── helpers ── */
     function esc(s) {
       return String(s == null ? '' : s)
         .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-    }
-    function escAttr(s) {
-      return String(s == null ? '' : s).replace(/"/g,'&quot;');
     }
     function readTime(content) {
       var words = (content || '').replace(/<[^>]*>/g,' ').split(/\s+/).filter(Boolean).length;
@@ -368,19 +461,20 @@
     }
     function setMeta(name, value) {
       var el = document.querySelector('meta[name="' + name + '"]');
-      if (el) el.setAttribute('content', escAttr(value));
+      if (el) el.setAttribute('content', String(value == null ? '' : value));
     }
     function setOG(prop, value) {
       var el = document.querySelector('meta[property="' + prop + '"]');
-      if (el) el.setAttribute('content', escAttr(value));
+      if (el) el.setAttribute('content', String(value == null ? '' : value));
     }
     function setTwitter(name, value) {
       var el = document.querySelector('meta[name="' + name + '"]');
-      if (el) el.setAttribute('content', escAttr(value));
+      if (el) el.setAttribute('content', String(value == null ? '' : value));
     }
 
     /* ── find article ── */
-    var articles = window.NF_ARTICLES || [];
+    var databaseLoaded = Array.isArray(window.NF_ARTICLES);
+    var articles = databaseLoaded ? window.NF_ARTICLES : [];
     var slug = getSlug();
     var article = null;
     for (var i = 0; i < articles.length; i++) {
@@ -389,14 +483,23 @@
 
     var root = document.getElementById('article-root');
 
-    /* ── NOT FOUND ── */
+    /* Missing and temporarily unavailable articles are handled separately. */
+    if (!root) return;
     if (!article) {
-      root.innerHTML =
-        '<div class="not-found">' +
-          '<h2>Article not found</h2>' +
-          '<p>This article may have moved or been removed.</p>' +
-          '<a href="blog.html" style="color:var(--gold)">← Back to Journal</a>' +
-        '</div>';
+      // A verified standalone file provides a safe fallback link for a legacy URL.
+      if (STATIC_ARTICLE_SLUGS.has(slug)) {
+        var fallbackURL = BASE_URL + articlePath(slug);
+        setCanonical(fallbackURL);
+        root.innerHTML = '<div class="not-found"><h1>Read the complete article</h1><p>The standalone Journal page is available.</p><a href="' + esc(fallbackURL) + '">Open article &rarr;</a> · <a href="blog.html">Back to Journal</a></div>';
+      } else if (databaseLoaded && articles.length) {
+        // Only mark truly missing entries, not a temporary articles.js loading failure.
+        setMeta('robots', 'noindex,follow');
+        document.title = 'Article Not Found | NoirFleet';
+        root.innerHTML = '<div class="not-found"><h1>Article not found</h1><p>This article may have moved or been removed.</p><a href="blog.html">Back to Journal</a></div>';
+      } else {
+        document.title = 'Travel Journal | NoirFleet';
+        root.innerHTML = '<div class="not-found"><h1>Travel Journal temporarily unavailable</h1><p>Please try refreshing the page or visit the Journal.</p><a href="blog.html">Back to Journal</a></div>';
+      }
       return;
     }
 
@@ -405,19 +508,19 @@
        This is what Google needs to index correctly
     ══════════════════════════════════════════ */
 
-    var pageTitle  = article.title + ' | NoirFleet';
+    var pageTitle  = /(?:[|—–-]\s*)Noir\s*Fleet\s*$/i.test(article.title) ? article.title : article.title + ' | NoirFleet';
     var pageDesc   = article.excerpt || article.title;
-    var pageURL    = BASE_URL + 'article.html?slug=' + encodeURIComponent(article.slug);
-    var pageImage  = article.image
-                     ? BASE_URL + article.image
-                     : BASE_URL + 'banner.png';
+    var pageURL    = BASE_URL + articlePath(article.slug);
+    var pageImage  = BASE_URL + 'banner.png';
+    if (article.image) {
+      try { var imageURL = new URL(article.image, BASE_URL); if (imageURL.protocol === 'https:' || imageURL.protocol === 'http:') pageImage = imageURL.href; } catch (e) {}
+    }
 
     /* Title */
     document.title = pageTitle;
 
     /* Canonical */
-    var canonEl = document.querySelector('link[rel="canonical"]');
-    if (canonEl) canonEl.setAttribute('href', pageURL);
+    setCanonical(pageURL);
 
     /* Meta description */
     setMeta('description', pageDesc);
@@ -442,26 +545,18 @@
       "headline": article.title,
       "description": pageDesc,
       "url": pageURL,
-      "datePublished": article.date || "",
-      "dateModified": article.date || "",
-      "author": {
-        "@type": "Organization",
-        "name": "NoirFleet"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "NoirFleet",
-        "logo": {
-          "@type": "ImageObject",
-          "url": BASE_URL + "logo.jpg"
-        }
-      },
+      "author": { "@id": BASE_URL + "#organization" },
+      "publisher": { "@id": BASE_URL + "#organization" },
       "image": pageImage,
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": pageURL
       }
     };
+    var published = isoDate(article.datePublished || article.date);
+    var modified = isoDate(article.dateModified || article.modifiedDate);
+    if (published) articleSchema.datePublished = published;
+    if (modified) articleSchema.dateModified = modified;
     var schemaEl = document.getElementById('article-schema');
     if (schemaEl) schemaEl.textContent = JSON.stringify(articleSchema);
 
@@ -498,15 +593,18 @@
     /* ══════════════════════════════════════════
        RELATED ARTICLES
     ══════════════════════════════════════════ */
-    var related = articles.filter(function(a) {
-      return a.slug !== article.slug && a.category === article.category;
-    }).slice(0, 3);
-    if (related.length < 3) {
-      var others = articles.filter(function(a) {
-        return a.slug !== article.slug && a.category !== article.category;
+    var seenRelated = new Set([article.slug]);
+    var related = [];
+    function collectRelated(sameCategory) {
+      articles.forEach(function(a) {
+        if (!a || !a.slug || seenRelated.has(a.slug) || related.length >= 3) return;
+        if ((a.category === article.category) !== sameCategory) return;
+        seenRelated.add(a.slug);
+        related.push(a);
       });
-      related = related.concat(others).slice(0, 3);
     }
+    collectRelated(true);
+    if (related.length < 3) collectRelated(false);
 
     /* ══════════════════════════════════════════
        RENDER PAGE
@@ -525,7 +623,7 @@
             var rImg = r.image
               ? '<img src="' + esc(r.image) + '" alt="' + esc(r.title) + '" onerror="this.style.display=\'none\'">'
               : '';
-            return '<a class="related-card" href="article.html?slug=' + encodeURIComponent(r.slug) + '">' +
+            return '<a class="related-card" href="' + esc(articlePath(r.slug)) + '">' +
               rImg +
               '<div class="related-card-body">' +
                 '<div class="related-card-cat">' + esc(r.category || '') + '</div>' +
