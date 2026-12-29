@@ -464,3 +464,230 @@
   })();
 
 })();
+
+/* ════════════════════════════════════════════
+   NoirFleet — Google Analytics 4
+   Basic consent mode: only load GA after permission.
+   Contact clicks are intent events, not completed leads.
+════════════════════════════════════════════ */
+(function () {
+  'use strict';
+  var ID = 'G-QYG5E8B1KQ';
+  var KEY = 'nf_analytics_consent_v1';
+  var DAYS = 180;
+  var consent = null;
+  var loaded = false;
+  var notice;
+  var settingsButton;
+  var style;
+
+  if (window.__nfAnalyticsInitialized) return;
+  window.__nfAnalyticsInitialized = true;
+
+  function readChoice() {
+    try {
+      var data = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (data && (data.choice === 'granted' || data.choice === 'denied') &&
+          typeof data.time === 'number' && Date.now() - data.time < DAYS * 86400000) return data.choice;
+    } catch (_) {}
+    return null;
+  }
+
+  function remember(choice) {
+    try { localStorage.setItem(KEY, JSON.stringify({ choice: choice, time: Date.now() })); } catch (_) {}
+  }
+
+  function googleConsent(analytics) {
+    return {
+      analytics_storage: analytics,
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    };
+  }
+
+  // Keep campaign attribution and the old Journal slug route, but exclude
+  // unrelated query fields (e.g. contact details) and URL fragments.
+  function safePageLocation() {
+    var url = new URL(window.location.href);
+    var kept = new URLSearchParams();
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'slug'].forEach(function (name) {
+      var value = url.searchParams.get(name);
+      if (value && value.length <= 180 && !/@|%40|\b\d{9,}\b/i.test(value) &&
+          (name !== 'slug' || /^[a-z0-9-]+$/i.test(value))) kept.set(name, value);
+    });
+    return url.origin + url.pathname + (kept.toString() ? '?' + kept.toString() : '');
+  }
+
+  function safeReferrer() {
+    try {
+      var url = new URL(document.referrer);
+      return url.protocol === 'https:' || url.protocol === 'http:' ? url.origin + url.pathname : '';
+    } catch (_) { return ''; }
+  }
+
+  function startAnalytics() {
+    if (consent !== 'granted') return;
+    window['ga-disable-' + ID] = false;
+    if (!loaded) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', googleConsent('denied'));
+      window.gtag('consent', 'update', googleConsent('granted'));
+      window.gtag('js', new Date());
+
+      // Do not inject another copy if this measurement ID was already loaded.
+      var existing = Array.prototype.some.call(document.scripts, function (script) {
+        return script.src && script.src.indexOf('googletagmanager.com/gtag/js') !== -1 &&
+          script.src.indexOf('id=' + ID) !== -1;
+      });
+      if (!existing) {
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+        document.head.appendChild(script);
+      }
+      loaded = true;
+    } else {
+      window.gtag('consent', 'update', googleConsent('granted'));
+    }
+    window.gtag('config', ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: safePageLocation(),
+      page_referrer: safeReferrer(),
+      send_page_view: true
+    });
+  }
+
+  function removeAnalyticsCookies() {
+    var host = window.location.hostname;
+    document.cookie.split(';').forEach(function (part) {
+      var name = part.split('=')[0].trim();
+      if (name !== '_ga' && name.indexOf('_ga_') !== 0) return;
+      document.cookie = name + '=; Max-Age=0; Path=/';
+      document.cookie = name + '=; Max-Age=0; Path=/; Domain=' + host;
+      if (host === 'noirfleet.com' || /\.noirfleet\.com$/.test(host)) {
+        document.cookie = name + '=; Max-Age=0; Path=/; Domain=.noirfleet.com';
+      }
+    });
+  }
+
+  function choose(choice) {
+    var previous = consent;
+    consent = choice;
+    remember(choice);
+    if (choice === 'granted' && previous !== 'granted') startAnalytics();
+    if (choice === 'denied') {
+      window['ga-disable-' + ID] = true;
+      if (loaded) {
+        window.gtag('consent', 'update', googleConsent('denied'));
+      }
+      removeAnalyticsCookies();
+    }
+    if (notice) notice.hidden = true;
+    if (settingsButton && previous) settingsButton.focus();
+  }
+
+  function trackContact(eventName) {
+    if (consent !== 'granted' || !loaded || typeof window.gtag !== 'function') return;
+    // Only fixed event names are sent, never messages, numbers, emails or form fields.
+    window.gtag('event', eventName, { send_to: ID });
+  }
+
+  function onClick(event) {
+    var anchor = event.target && event.target.closest && event.target.closest('a[href]');
+    if (!anchor) return;
+    var raw = anchor.getAttribute('href') || '';
+    if (/^tel:/i.test(raw)) { trackContact('phone_click'); return; }
+    if (/^mailto:/i.test(raw)) { trackContact('email_click'); return; }
+    try {
+      var url = new URL(raw, window.location.href);
+      if (['wa.me', 'api.whatsapp.com', 'web.whatsapp.com', 'whatsapp.com', 'www.whatsapp.com'].indexOf(url.hostname) >= 0) {
+        trackContact('whatsapp_click');
+      } else if (url.origin === window.location.origin && /\/contact\.html$/i.test(url.pathname)) {
+        trackContact('enquiry_click');
+      }
+    } catch (_) {}
+  }
+
+  function mountNotice() {
+    style = document.createElement('style');
+    style.textContent = [
+      '#nf-analytics-notice[hidden]{display:none!important;}',
+      '#nf-analytics-notice{position:fixed;left:20px;bottom:24px;width:min(410px,calc(100% - 40px));box-sizing:border-box;background:#141416;border:1px solid #44403a;color:#f0ede6;border-radius:12px;padding:18px;z-index:9997;box-shadow:0 8px 30px rgba(0,0,0,.35);font:14px/1.5 "DM Sans",system-ui,sans-serif;text-align:left;}',
+      '#nf-analytics-notice strong{display:block;font-size:16px;margin-bottom:5px;}',
+      '#nf-analytics-notice p{margin:0 0 13px;color:#dfdbd3;}',
+      '#nf-analytics-actions{display:flex;gap:8px;flex-wrap:wrap;}',
+      '#nf-analytics-notice button{flex:1;min-width:116px;border:1px solid #c9ad69;border-radius:6px;background:transparent;color:#f0ede6;font:inherit;font-weight:600;padding:9px 10px;cursor:pointer;}',
+      '#nf-analytics-notice button:hover,#nf-analytics-notice button:focus-visible{background:#302b22;outline:2px solid #ffd166;outline-offset:2px;}',
+      '#nf-analytics-settings{border:0;background:transparent;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0;}',
+      '@media(max-width:600px){#nf-analytics-notice{left:12px;bottom:98px;width:calc(100% - 24px);padding:14px;}}'
+    ].join('');
+    document.head.appendChild(style);
+
+    notice = document.createElement('section');
+    notice.id = 'nf-analytics-notice';
+    notice.setAttribute('aria-label', 'Analytics privacy choices');
+    notice.innerHTML =
+      '<strong>Analytics preferences</strong>' +
+      '<p>With your permission, NoirFleet uses Google Analytics to understand website traffic and improve our services. Optional analytics cookies are off until you accept. You can change your choice anytime.</p>' +
+      '<div id="nf-analytics-actions">' +
+      '<button type="button" data-choice="granted">Accept analytics</button>' +
+      '<button type="button" data-choice="denied">Reject analytics</button>' +
+      '</div>';
+    notice.hidden = consent !== null;
+    notice.querySelectorAll('button').forEach(function (button) {
+      button.addEventListener('click', function () { choose(button.getAttribute('data-choice')); });
+    });
+    document.body.appendChild(notice);
+
+    settingsButton = document.createElement('button');
+    settingsButton.id = 'nf-analytics-settings';
+    settingsButton.type = 'button';
+    settingsButton.textContent = 'Analytics preferences';
+    settingsButton.addEventListener('click', function () {
+      notice.hidden = false;
+      notice.querySelector('button').focus();
+    });
+    var footer = document.querySelector('.footer-bottom') || document.querySelector('footer');
+    if (footer) {
+      var wrapper = document.createElement('p');
+      wrapper.className = 'muted';
+      wrapper.appendChild(settingsButton);
+      footer.appendChild(wrapper);
+    } else {
+      settingsButton.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9996;background:#141416;color:#f0ede6;padding:6px 10px;border-radius:6px;font-size:12px;';
+      document.body.appendChild(settingsButton);
+    }
+  }
+
+  function init() {
+    consent = readChoice();
+    if (consent === 'granted') startAnalytics();
+    else window['ga-disable-' + ID] = true;
+    mountNotice();
+    document.addEventListener('click', onClick, true);
+    // Respect a change in another tab: stop collecting until the next explicit
+    // choice or page navigation. No forced reload or lost form entry.
+    window.addEventListener('storage', function (event) {
+      if (event.key !== KEY && event.key !== null) return;
+      var choice = readChoice();
+      if (choice === consent) return;
+      if (choice === 'granted') {
+        consent = choice;
+        startAnalytics();
+        notice.hidden = true;
+      } else {
+        consent = choice;
+        window['ga-disable-' + ID] = true;
+        if (loaded) window.gtag('consent', 'update', googleConsent('denied'));
+        removeAnalyticsCookies();
+        notice.hidden = choice !== null;
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
+  else init();
+})();
